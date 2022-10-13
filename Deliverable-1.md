@@ -1,9 +1,20 @@
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum elementum. Fusce nec libero ex. Quisque imperdiet, lectus eget maximus imperdiet, sapien tortor varius turpis, sit amet aliquet nibh tortor ut sem. Morbi sit amet tincidunt magna. Proin eleifend ante sit amet justo malesuada ultricies. Phasellus vel tempor enim. Etiam eget aliquet ipsum. Ut in mollis purus. Sed ac rutrum quam, at volutpat metus. Fusce fringilla velit ligula, non scelerisque elit bibendum a. Vivamus in convallis ex. Vivamus mattis quam ac felis porta ultrices.
 
+# Effort Table
+
+|         Name         | Contributions                                            | Effort (hours) |
+| :------------------: | -------------------------------------------------------- | :------------: |
+|       Siger Ma       | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
+|     Victor Zhao      | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
+|     Zahra Landou     | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
+|      Eric Joung      | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
+| Kieyan Mamiche Afara | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
+|      Kevin Luo       | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
+
 # Requirements
 
 ## Functional  requirements:  
-**FR1**. The  museum system shall allow the user to login to their account by entering a unique username and password.  
+**FR1**. The museum system shall allow the user to login to their account by entering a unique username and password.  
 
 **FR2**. The museum system shall generate an employee user account and display its information for the manager to see when he enters the details of a new hire.  
 
