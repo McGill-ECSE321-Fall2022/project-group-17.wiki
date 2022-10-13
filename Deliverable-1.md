@@ -6,7 +6,73 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 # Use-case diagrams
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum elementum. Fusce nec libero ex. Quisque imperdiet, lectus eget maximus imperdiet, sapien tortor varius turpis, sit amet aliquet nibh tortor ut sem. Morbi sit amet tincidunt magna. Proin eleifend ante sit amet justo malesuada ultricies. Phasellus vel tempor enim. Etiam eget aliquet ipsum. Ut in mollis purus. Sed ac rutrum quam, at volutpat metus. Fusce fringilla velit ligula, non scelerisque elit bibendum a. Vivamus in convallis ex. Vivamus mattis quam ac felis porta ultrices.
+## Use-case diagram for FR5
+
+**Requirement:** The museum system shall allow a visitor to purchase museum passes and add the tickets to their account while also sending them to the visitor via email.
+
+**Diagram:**
+![image](https://user-images.githubusercontent.com/57853339/195661840-f570c094-d0d3-44e4-b717-062e4eedd843.png)
+
+**Purchase museum pass scenario:**
+1. Visitor logs in to the website.  
+1a. Visitor's account session on the website terminates.  
+1a.1. Purchase is cancelled.  
+1b. Visitor closes the website.  
+1b.1. Purchase is cancelled.  
+2. Visitor visits the page to purchase passes.
+2a. Visitor's account session on the website terminates.
+2a.1. Purchase is cancelled.
+2b. Visitor closes the website.
+2b.1. Purchase is cancelled.
+3. Visitor chooses a pass to purchase and its date and time(?).
+3a. Visitor's account session on the website terminates.
+3a1. Purchase is cancelled.
+3b. Visitor closes the website.
+3b1. Purchase is cancelled.
+4. Visitor enters his payment information.  
+4a. Visitor's account session on the website terminates.  
+4a.1. Purchase is cancelled.  
+4b. Visitor closes the website.  
+4b.1. Purchase is cancelled.  
+5. Visitor confirms payment.
+5a. Visitor's account session on the website terminates.
+5a1. Purchase is cancelled.
+5b. Visitor closes the website.
+5b.1. Purchase is cancelled.
+5c. Visitor cancels the purchase.
+5c1. Purchase is cancelled.
+6. Payment system validates the visitor's payment and generates a receipt.
+6a. Payment system refuses the visitor's payment.
+6a.1. Purchase is cancelled and the scenario resumes from step 4 of main scenario.
+7. Museum system validates the purchase and generates a ticket.
+7a. Museum system refuses the purchase because of the museum's accommodation capacity(?).
+7a.1. Purchase is cancelled and the scenario resumes from step 3 of main scenario.
+7b. Museum system refuses the purchase because the visitor is blacklisted(?).
+7b.1. Purchase is cancelled and the scenario resumes from step 2 of main scenario.
+8. Visitor receives his receipt and ticket via email.
+8a. Email fails to send.
+8a.1. Employee receives a notice of the failed email accompanied by the user's account information, payment receipt and ticket.
+8a.2. Warning is issued to the user through his account about possible email errors.
+9. Visitor views his tickets from his email or from his account on the website when he is logged in.
+9a. Visitor wishes to edit his pass.
+9a.1. Visitor contacts an employee during the museum's operating hours.
+9a.2. Employee modifies the ticket and sends a confirmation email.
+9a.2a. Price of pass remains the same.
+9a.2a.1. Scenario resumes from step 5 of main scenario.
+9a.2b. Price of the new pass is different from the original pass.
+9a.2b.1. Scenario resumes from step 4 of main scenario to pay or refund the difference.
+10. Staff verifies the pass validity of visitors at the beginning of their visit to the museum.
+10a. Visitor visits the museum at the wrong time before the validity period of the pass.
+10a.a. Visitor buys another pass for the correct time.
+10a.b. Visitor visits another time.
+10a.c. Scenario resumes from step 9a of main scenario.
+10b. Visitor visits the museum at the wring time after the ticket has expired
+10b.1. Visitor buys another pass for the correct time.
+
+_Note:_
+_- 1, 2, 3, ... represents steps_
+_- a, b, c, ... represents alternatives_
+
 
 # UML Class Diagram
 
