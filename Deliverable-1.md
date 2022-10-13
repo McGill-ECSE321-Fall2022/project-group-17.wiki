@@ -13,7 +13,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 # Requirements
 
-## Functional  requirements:  
+## Functional  requirements  
 **FR1**. The museum system shall allow the user to login to their account by entering a unique username and password.  
 
 **FR2**. The museum system shall generate an employee user account and display its information for the manager to see when he enters the details of a new hire.  
