@@ -69,9 +69,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 10b. Visitor visits the museum at the wring time after the ticket has expired  
 10b.1. Visitor buys another pass for the correct time.  
 
-Note:_  
-_- 1, 2, 3, ... represents steps_  
-_- a, b, c, ... represents alternatives_  
+_Note:_  
+- _1, 2, 3, ... represents steps_  
+- _a, b, c, ... represents alternatives_  
 
 
 # UML Class Diagram
