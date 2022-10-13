@@ -4,21 +4,34 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 ## Functional  requirements:  
 **FR1**. The  museum system shall allow the user to login to their account by entering a unique username and password.  
+
 **FR2**. The museum system shall generate an employee user account and display its information for the manager to see when he enters the details of a new hire.  
+
 **FR3**. The museum system shall allow the (museum staff) employee to add or move, or remove artwork from a room/storage.  
+
 **FR4**. The museum system shall notify the visitor with the pick-up or delivery details when their request to take an item on loan and the payment for it are approved by an employee.  
+
 **FR5**. The museum system shall allow a visitor to purchase museum passes and add the tickets to their account while also sending them to the visitor via email.  
+
 **FR6**. The museum system shall allow a visitor to browse all artwork the museum owns and shall generate their availability for loan and rental fees, if it applies, when the user loads the page.  
+
 **FR7**. The museum system shall allow the (museum staff) employee to update the status of whether the artwork is on loan, on display, or in storage.  
+
 **FR8**. The museum system shall delete the employee account when the manager fires an employee by using their unique id.  
+
 **FR9**. The museum system shall allow the manager to decide on the rental fees of artworks that are available for loan.  
+
 **FR10**. The museum system shall allow the manager to edit employees' schedules and notify the employee of their schedule change.  
 
 ## Non Functional  requirements
 **NFR1**. The museum system be able to display a minimum of 9 artworks without performance deterioration.  
+
 **NFR2**. The museum website shall be easy to navigate for visitors such that all visitor actions are available within one click from the main page.  
+
 **NFR3**. The museum website shall load all items on the webpage in less than 10 seconds.  
+
 **NFR4**. The museum shall notify a visitor of a loan confirmation within 3 minutes via email.  
+
 **NFR5**. The museum shall send a sign up confirmation email to the visitor within 3 minutes. 
 
 # Use-case diagrams
