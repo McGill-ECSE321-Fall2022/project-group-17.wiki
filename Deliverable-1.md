@@ -49,12 +49,13 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 ## Use-case diagram for FR5
 
-**Requirement:** The museum system shall allow a visitor to purchase museum passes and add the tickets to their account while also sending them to the visitor via email.
+**Requirement:** The museum software system shall allow a visitor to purchase museum passes and add the tickets to their account while also sending them to the visitor via email.
 
 **Diagram:**
 ![image](https://user-images.githubusercontent.com/57853339/195661840-f570c094-d0d3-44e4-b717-062e4eedd843.png)
 
-**Purchase museum pass scenario:**
+
+### Purchase museum pass structured scenario:
 1. Visitor logs in to the website.  
   1a. Visitor's account session on the website terminates.  
     1a.1. Purchase is cancelled.  
@@ -113,6 +114,35 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 _Note:_  
 - _1, 2, 3, ... represents steps_  
 - _a, b, c, ... represents alternatives_  
+
+## Use-case diagram for FR8
+
+**FR8**. The museum software system shall delete the employee account when the manager fires an employee by using their unique id.  
+
+**Diagram:**  
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/76463370/195948048-97d9b88a-a59f-485a-b85c-42b676fd2293.png">
+
+### FR8 structured scenario
+**Steps for main scenario**
+1. The manager enters their username and password
+2. The manager selects to view the list of all employees
+3. The manager clicks on the employee to be fired
+4. The manager clicks on "Delete account" to fire the employee
+5. The museum software system displays a window with a message that contains the name and id of the employee that prompts the manager to confirm their decision
+6. The manager clicks on "Confirm" to delete the account and fire the employee 
+7. The employee's account is removed from the museum software system
+
+**Alternative paths**
+
+**1a-1** The manager enters the wrong credentials, use case continues at step 1    
+**1a-2** If 5 consecutive failures at logging in, lock the account and an email is sent to the manager to reset the password, the use case continues at step 1. 
+**1b-1** The manager clicks "Forgot password"     
+**1b-2** The manager enters their email address    
+**1b-3** An email is sent to the manager to reset their password, the use case continues at step 1     
+**2a** There are no employees, the use case fails   
+**5a-1** The manager realizes they clicked on the wrong employee    
+**5a-2** The manager clicks on "Cancel", use case continues at step 3    
 
 
 # UML Class Diagram
