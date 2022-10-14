@@ -125,4 +125,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 # Key Design Decisions
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum elementum. Fusce nec libero ex. Quisque imperdiet, lectus eget maximus imperdiet, sapien tortor varius turpis, sit amet aliquet nibh tortor ut sem. Morbi sit amet tincidunt magna. Proin eleifend ante sit amet justo malesuada ultricies. Phasellus vel tempor enim. Etiam eget aliquet ipsum. Ut in mollis purus. Sed ac rutrum quam, at volutpat metus. Fusce fringilla velit ligula, non scelerisque elit bibendum a. Vivamus in convallis ex. Vivamus mattis quam ac felis porta ultrices.
+The employees will not be able to create their own accounts upon getting hired, the manager will create the account for them. The employees will then receive an employee id and password that they can use to login to the museum system, much like everyone else. Their id will be unique and they can always change their password. (Update Oct 13: In class the professor confirmed this, but we had made this decision before the announcement)
