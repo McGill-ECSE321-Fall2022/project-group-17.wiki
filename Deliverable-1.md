@@ -170,7 +170,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 **Requirement:** The museum system shall allow the manager to edit employees' schedules and notify the employee of their schedule change.  
 
-![Screen Shot 2022-10-14 at 5 46 45 PM](https://user-images.githubusercontent.com/77687862/196009096-c1404e8f-1d51-4d78-a00c-0d46c1dba3df.png)
+![Use case diagram final picture](https://user-images.githubusercontent.com/77687862/196009374-3a53279b-dff6-42b2-9b29-8a5b373fe042.png)
 
 ### Scenario
 
@@ -186,20 +186,20 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 ### Alternative scenario
 
-1a. Manager can't find employee's schedule. 
-1a.1. Employee's schedule doesn't exist. 
-1a.2. Employee's schedule is created and is blank. 
-1a.3. Return to step 1. 
+1a. Manager can't find employee's schedule.  
+1a.1. Employee's schedule doesn't exist.  
+1a.2. Employee's schedule is created and is blank.  
+1a.3. Return to step 1.  
  
-2a. Manager cannot edit employees schedule. 
-2a.1. Display error that has occurred. 
-2a.2. Return to step 2. 
+2a. Manager cannot edit employees schedule.  
+2a.1. Display error that has occurred.  
+2a.2. Return to step 2.  
  
-3a. Confirmation email is not received. 
-3a.1. Retry sending confirmation email every minute for 10 minutes in background. 
+3a. Confirmation email is not received.  
+3a.1. Retry sending confirmation email every minute for 10 minutes in background.  
 
-3a.1a. Warning is issued to the user through his account about possible email errors and advises to contact customer service. 
-3a.2. Return to step 4. 
+3a.1a. Warning is issued to the user through his account about possible email errors and advises to contact customer service.  
+3a.2. Return to step 4.  
 
 
 
