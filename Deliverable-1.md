@@ -128,8 +128,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 6a. Payment system refuses the visitor's payment.  
     6a.1. Purchase is cancelled and the scenario resumes from step 4 of main scenario.  
 8a. Email fails to send.  
-    8a.1. Employee receives a notice of the failed email accompanied by the user's account information, payment receipt and ticket.  
-    8a.2. Warning is issued to the user through his account about possible email errors.  
+    8a.1. Retry sending confirmation email every minute for 10 minutes in background.  
+        8a.1a. Warning is issued to the user through his account about possible email errors and advises to contact customer service.  
 
 ## Use-case diagram for FR8
 
