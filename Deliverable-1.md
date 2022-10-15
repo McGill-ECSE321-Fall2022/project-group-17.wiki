@@ -47,6 +47,40 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 # Use-case diagrams
 
+## Use-case diagram for FR1
+
+**Requirement:** The museum software system shall allow the user to login to their account by entering a unique username and password.  
+
+![image](https://user-images.githubusercontent.com/91026604/195999827-923a373b-33fa-4329-89d7-4402d09cb0c3.png)
+
+### Scenario
+
+- Actor: Users of the museum system (visitor, employee, manager)
+- Goal: Log a user into the museum system
+
+### Steps for the main scenario
+
+1. The user enters their email and password.
+2. The user clicks on the login button.
+3. The system validates the user's credentials.
+4. The system logs the user into the museum system.
+
+### Alternative scenario
+
+2a. The user enters the wrong credentials  
+  2a.1 The system marks the invalid user inputs in red and asks for rectification.  
+  2a.2 The user re-enters their credentials.  
+  2a.3 Go back to step 3.  
+2b. The user forgets their password.  
+  2b.1 The user clicks on the forgot password button.
+  2b.2 The user enters their email address they signed in with.  
+  2b.3 The system sends an email to the user to reinitialize their password.  
+  2b.4 The user navigates to their email.  
+  2b.5 The user clicks on the link sent to their email.  
+  2b.6 The user enters their new password.  
+  2b.7 Go back to step 1.
+
+
 ## Use-case diagram for FR5
 
 **Requirement:** The museum software system shall allow a visitor to purchase museum passes and add the tickets to their account while also sending them to the visitor via email.
