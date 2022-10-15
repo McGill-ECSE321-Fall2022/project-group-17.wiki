@@ -18,7 +18,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 **FR2**. The museum software system shall generate an employee user account and display its information for the manager to see when he enters the details of a new hire.  
 
-**FR3**. The museum software system shall allow the (museum staff) employee to add or move, or remove artwork from a room/storage.  
+**FR3**. The museum software system shall allow the (museum staff) employee to move artwork from a room/storage.  
 
 **FR4**. The museum software system shall notify the visitor with the pick-up or delivery details when their request to take an item on loan and the payment for it are approved by an employee.  
 
