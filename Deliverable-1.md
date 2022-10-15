@@ -71,12 +71,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
   2a.1 The system marks the invalid user inputs in red and asks for rectification.  
   2a.2 The user re-enters their credentials.  
   2a.3 Go back to step 3.  
-## Alternative scenario
-
-2a. The user enters the wrong credentials  
-  2a.1 The system marks the invalid user inputs in red and asks for rectification.  
-  2a.2 The user re-enters their credentials.  
-  2a.3 Go back to step 3.  
 2b. The user forgets their password.  
   2b.1 The user clicks on the forgot password button.  
   2b.2 The user enters their email address they signed in with.  
