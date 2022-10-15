@@ -71,10 +71,21 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
   2a.1 The system marks the invalid user inputs in red and asks for rectification.  
   2a.2 The user re-enters their credentials.  
   2a.3 Go back to step 3.  
+## Alternative scenario
+
+2a. The user enters the wrong credentials  
+  2a.1 The system marks the invalid user inputs in red and asks for rectification.  
+  2a.2 The user re-enters their credentials.  
+  2a.3 Go back to step 3.  
 2b. The user forgets their password.  
-  2b.1 The user clicks on the forgot password button.  
+  2b.1 The user clicks on the forgot password button.
   2b.2 The user enters their email address they signed in with.  
+  2b.3 The system checks if there exists an account with the entered email.  
+    2b.3.a Go back to step 1 if there is no account linked to the entered email.  
   2b.3 The system sends an email to the user to reinitialize their password.  
+    2b.3.a The email fails to send.  
+    2b.3.b The system retries sending the email every minute for 10 minutes.  
+    2b.3.c The system alerts the user to contact customer service.  
   2b.4 The user navigates to their email.  
   2b.5 The user clicks on the link sent to their email.  
   2b.6 The user enters their new password.  
