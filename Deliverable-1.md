@@ -190,14 +190,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 1a.1. Employee's schedule doesn't exist.  
 1a.2. Employee's schedule is created and is blank.  
 1a.3. Return to step 1.  
- 
 2a. Manager cannot edit employees schedule.  
 2a.1. Display error that has occurred.  
 2a.2. Return to step 2.  
- 
 3a. Confirmation email is not received.  
 3a.1. Retry sending confirmation email every minute for 10 minutes in background.  
-
 3a.1a. Warning is issued to the user through his account about possible email errors and advises to contact customer service.  
 3a.2. Return to step 4.  
 
