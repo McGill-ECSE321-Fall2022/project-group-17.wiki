@@ -183,3 +183,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 # Key Design Decisions
 
 The employees will not be able to create their own accounts upon getting hired, the manager will create the account for them. The employees will then receive an employee id and password that they can use to login to the museum system, much like everyone else. Their id will be unique and they can always change their password. (Update Oct 13: In class the professor confirmed this, but we had made this decision before the announcement)
+
+Oct 14:
+We’ve defined a shift class that has a name attribute, where we can define default shifts (For employees: morning, afternoon, night, fullDay and for the museum: regularHours, holidayHours, closed) along with their starting and ending hours. We will prepopulate the Shift table in the database upon launching the application for the first time. We will also prepopulate the database with a few default artworks. 
+Starting and ending hours of the museum are represented by integers instead of Date.
+Capacity of rooms will be checked with a counter.
+
