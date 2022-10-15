@@ -166,11 +166,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 **Alternative paths**
 
-**1a-1** The manager enters the wrong credentials, use case continues at step 1    
-**1a-2** If 5 consecutive failures at logging in, lock the account and an email is sent to the manager to reset the password, the use case continues at step 1  
-**1b-1** The manager clicks "Forgot password"     
-**1b-2** The manager enters their email address    
-**1b-3** An email is sent to the manager to reset their password, the use case continues at step 1     
+**1a-1** The manager enters the wrong credentials, use case continues at step 1        
 **2a** There are no employees, the use case fails   
 **5a-1** The manager realizes they clicked on the wrong employee    
 **5a-2** The manager clicks on "Cancel", use case continues at step 3    
