@@ -89,6 +89,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 ![image](https://user-images.githubusercontent.com/57853339/195996879-90c7324f-4dac-4650-b43d-549984be2ade.png)
 
+### Scenario
+- Actors: Users of the museum (visitor and staff), payment system.
+- Goal: Purchase a museum pass and use it.
+
 ### Purchase museum pass main success scenario:
 1. Visitor logs in to the website.  
 2. Visitor visits the page to purchase passes.  
