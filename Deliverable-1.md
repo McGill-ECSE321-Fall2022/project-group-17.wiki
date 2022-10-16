@@ -4,7 +4,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 |         Name         | Contributions                                            | Effort (hours) |
 | :------------------: | -------------------------------------------------------- | :------------: |
-|       Siger Ma       | Requirements, use-case diagram and scenario for FR5, UML class diagram, setup for Gradle and Spring |       15        |
+|       Siger Ma       | Requirements, use-case diagram and scenario for FR5, UML class diagram, setup for Gradle and Spring |       16        |
 |     Victor Zhao      | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
 |     Zahra Landou     | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
 |      Eric Joung      | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
