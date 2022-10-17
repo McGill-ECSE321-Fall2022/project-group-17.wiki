@@ -92,7 +92,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 ### Diagram:
 
-![image](https://user-images.githubusercontent.com/57853339/195996879-90c7324f-4dac-4650-b43d-549984be2ade.png)
+![image](https://user-images.githubusercontent.com/57853339/196300582-4c3fbe53-d531-4f19-9f51-b6ac97f04514.png)
 
 ### Scenario
 - Actors: Users of the museum (visitor and staff), payment system.
@@ -101,15 +101,14 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 ### Purchase museum pass main success scenario:
 1. Visitor logs in to the website.  
 2. Visitor visits the page to purchase passes.  
-3. Visitor chooses how many passes to purchase.
+3. Visitor chooses how many passes to purchase and their dates.
 4. Visitor enters his payment information.  
 5. Visitor confirms payment.  
 6. Payment system validates the visitor's payment and generates a receipt.   
 7. Museum system validates the purchase and generates a ticket.   
-8. Visitor receives his receipt via email.  
-9. Visitor views his tickets from his account on the website when he is logged in.   
-10. Visitor uses his pass at the museum.  
-11. Staff verifies the pass validity of visitors at the beginning of their visit to the museum and removes the used pass from the system.
+8. Visitor receives his receipt and ticket via email.  
+9. Visitor views his tickets from his email or from his account on the website when he is logged in.  
+11. Staff verifies the pass validity of visitors at the beginning of their visit to the museum.
 
 ### Purchase museum pass alternatives:
 1a. Visitor's account session on the website terminates.  
@@ -139,6 +138,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 8a. Email fails to send.  
     8a.1. Retry sending confirmation email every minute for 10 minutes in background.  
         8a.1a. Warning is issued to the user through his account about possible email errors and advises to contact customer service.  
+10a. Visitor visits the museum at the wrong time before the validity period of the pass.  
+    10a.a. Visitor buys another pass for the correct time.  
+    10a.b. Visitor visits another time.   
+10b. Visitor visits the museum at the wrong time after the ticket has expired.  
+    10b.1. Visitor buys another pass for the correct time.  
 
 ## Use-case diagram for FR8
 
