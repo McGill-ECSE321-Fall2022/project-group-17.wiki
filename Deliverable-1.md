@@ -206,7 +206,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 # UML Class Diagram
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum elementum. Fusce nec libero ex. Quisque imperdiet, lectus eget maximus imperdiet, sapien tortor varius turpis, sit amet aliquet nibh tortor ut sem. Morbi sit amet tincidunt magna. Proin eleifend ante sit amet justo malesuada ultricies. Phasellus vel tempor enim. Etiam eget aliquet ipsum. Ut in mollis purus. Sed ac rutrum quam, at volutpat metus. Fusce fringilla velit ligula, non scelerisque elit bibendum a. Vivamus in convallis ex. Vivamus mattis quam ac felis porta ultrices.
+![ECSE 321 - UML](https://user-images.githubusercontent.com/57853339/197366341-0a9ba80b-9550-4271-a666-c4789c2aab92.png)
 
 # Meeting Minutes
 
