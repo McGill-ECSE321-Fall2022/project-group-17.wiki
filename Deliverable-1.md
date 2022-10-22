@@ -268,6 +268,34 @@ The main purpose of this meeting is to design the UML class diagram.
 ### Next date of meeting
 The next meeting will begin on **Saturday, October 14, 2022, 4:00 PM**, **online**.
 
+## Minutes of Meeting 3
+### ECSE 321 – Deliverable 1
+**Team 17**  
+Saturday, October 15, 2022, 4:00 PM  - 6:00 PM.  
+Online.
+
+|In Attendance:|Regrets:|
+|---|---|
+|Eric Joung, Kevin Luo, Kieyan Mamiche Afara, Siger Ma, Victor Zhao, Zahra Landou| None     |
+
+### Main purpose of the meeting:
+The main purpose of this meeting is to review tasks that are completed.
+
+### Minutes
+|Discussion Items:|Actions:|
+|---|--------|
+|1. Review the use-case diagrams and scenarios.| 1. Review is done and most use-case diagrams are done.|
+|2. Review the Gradle and Spring setup.|2. Reviewed and informed everyone on how to build and run the back-end application.|
+
+###  Goal for next meeting
+1. Start writing the Umple file.
+
+### Roles & Responsibilities in the meantime
+**Everyone:** Create the issues for the requirements. Setup the local computers to run the Gradle application.
+
+### Next date of meeting
+The next meeting will begin on **Saturday, October 22, 2022, 3:00 PM** at **Trottier building**.
+
 # Key Design Decisions
 
 The employees will not be able to create their own accounts upon getting hired, the manager will create the account for them. The employees will then receive an employee id and password that they can use to login to the museum system, much like everyone else. Their id will be unique and they can always change their password. (Update Oct 13: In class the professor confirmed this, but we had made this decision before the announcement)
