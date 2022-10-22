@@ -237,7 +237,36 @@ The main purpose of this meeting is to organize ourselves, find and write the re
 **Everyone:** Draw up the use-case diagrams and write a scenario for the requirement assigned to them.
 
 ### Next date of meeting
-The next meeting will begin on **Friday, October 10, 2022, 6:00 pm** at **Trottier**
+The next meeting will begin on **Friday, October 10, 2022, 6:00 pm** at **Trottier**.
+
+## Minutes of Meeting 2
+### ECSE 321 – Deliverable 1
+**Team 17**  
+Friday, October 14, 2022, 6:00 PM - : 9:00 PM.  
+Trottier Building.
+
+|In Attendance:|Regrets:|
+|---|---|
+|Eric Joung, Kevin Luo, Kieyan Mamiche Afara, Siger Ma, Victor Zhao, Zahra Landou| None     |
+
+### Main purpose of the meeting:
+The main purpose of this meeting is to design the UML class diagram.
+
+### Minutes
+|Discussion Items:|Actions:|
+|---|--------|
+|1. Design UML class diagram.| 1. We mostly finished designing the class diagram with a few questions left that we need to clarify. Questions: 1) When to use unidirectional or bidirectional associations 2) Inheritance of the ids 3) Unsure about the implementation of the abstract Staff class (maybe better to make Manager subclass of Employee)|
+
+###  Goal for next meeting
+1. Review the use-case diagrams and scenarios.
+2. Review the Gradle and Spring setup.
+3. Start writing the Umple file.
+
+### Roles & Responsibilities in the meantime
+**Everyone:** None.
+
+### Next date of meeting
+The next meeting will begin on **Saturday, October 14, 2022, 4:00 PM**, **online**.
 
 # Key Design Decisions
 
