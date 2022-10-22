@@ -296,6 +296,38 @@ The main purpose of this meeting is to review tasks that are completed.
 ### Next date of meeting
 The next meeting will begin on **Saturday, October 22, 2022, 3:00 PM** at **Trottier building**.
 
+## Minutes of Meeting 4
+### ECSE 321 – Deliverable 1
+**Team 17**  
+Saturday, October 22, 2022, 3:00 PM  - 6:00 PM.  
+Trottier Building.
+
+|In Attendance:|Regrets:|
+|---|---|
+|Eric Joung, Kevin Luo, Kieyan Mamiche Afara, Siger Ma, Victor Zhao, Zahra Landou| None     |
+
+### Main purpose of the meeting:
+The main purpose of this meeting is to review our domain model and generate its code.
+
+### Minutes
+|Discussion Items:|Actions:|
+|---|--------|
+|1. Go over each members’ progress on PostgreSQL database initializations.| 1. Help was provided, and everyone completed the initial setup for the application.|
+|2. Modify the domain model.|2. After consulting with Professor Marwan Kanaan and with TA Louis Hildebrand, we realized some changes to our UML class diagram were necessary. We need to better implement dates for good software engineering practice and to modify how tickets are implemented so they are not unlimited by time. We also needed to review some association multiplicities and directions. This was done and completed. Finished designing UML diagram.|
+|3. Generate Java code from finalized Umple class diagram.|3. Generated Java model from Umple Code in branch ‘issue32’.|
+|4. Worked on continuous integration.|4. Continuous integration workflow was implemented, but some errors and issues persist. A question was asked for this on the Discussion Boards on myCourses and we are waiting for an answer.|
+
+###  Goal for next meeting
+1. Learn how to use CrudRepository interface. 
+2. Learn how to write proper Springboot tests for persistence layer. 
+3. Assign test cases to each team member.
+
+### Roles & Responsibilities in the meantime
+**Everyone:** Look into the CrudRepository interface. Look into how to write Springboot tests.
+
+### Next date of meeting
+The next meeting will begin on **to be determined**.
+
 # Key Design Decisions
 
 The employees will not be able to create their own accounts upon getting hired, the manager will create the account for them. The employees will then receive an employee id and password that they can use to login to the museum system, much like everyone else. Their id will be unique and they can always change their password. (Update Oct 13: In class the professor confirmed this, but we had made this decision before the announcement)
