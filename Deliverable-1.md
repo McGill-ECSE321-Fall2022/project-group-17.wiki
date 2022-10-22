@@ -210,7 +210,34 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum el
 
 # Meeting Minutes
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras accumsan dictum elementum. Fusce nec libero ex. Quisque imperdiet, lectus eget maximus imperdiet, sapien tortor varius turpis, sit amet aliquet nibh tortor ut sem. Morbi sit amet tincidunt magna. Proin eleifend ante sit amet justo malesuada ultricies. Phasellus vel tempor enim. Etiam eget aliquet ipsum. Ut in mollis purus. Sed ac rutrum quam, at volutpat metus. Fusce fringilla velit ligula, non scelerisque elit bibendum a. Vivamus in convallis ex. Vivamus mattis quam ac felis porta ultrices.
+## Minutes of Meeting 1
+### ECSE 321 – Deliverable 1
+**Team 17**  
+Monday, October 10, 2022, 1:00 PM - 3:50 PM.  
+Online.
+
+|In Attendance:|Regrets:|
+|---|---|
+|Eric Joung, Kevin Luo, Kieyan Mamiche Afara, Siger Ma, Victor Zhao, Zahra Landou| None     |
+
+### Main purpose of the meeting:
+The main purpose of this meeting is to organize ourselves, find and write the requirements.
+
+### Minutes
+|Discussion Items:|Actions:|
+|---|---|
+|1. Find and write requirements.|1. We found and wrote down 10 functional requirements and 5 non functional requirements. During this process, the design of the website, the features, and the database structure were also briefly discussed.|
+|2. Schedule meetings and work schedules. Figure out work distribution|2. We distributed the 6 most important requirements to each member so they can each work on one use-case diagram. The next meeting was also scheduled.|
+
+###  Goal for next meeting
+1. Design the domain model.
+2. Setup GitHub project, wiki, README file.
+
+### Roles & Responsibilities in the meantime
+**Everyone:** Draw up the use-case diagrams and write a scenario for the requirement assigned to them.
+
+### Next date of meeting
+The next meeting will begin on **Friday, October 10, 2022, 6:00 pm** at **Trottier**
 
 # Key Design Decisions
 
