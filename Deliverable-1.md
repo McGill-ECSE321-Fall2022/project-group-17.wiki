@@ -356,3 +356,8 @@ We’ve defined a shift class that has a name attribute, where we can define def
 Starting and ending hours of the museum are represented by integers instead of Date.
 Capacity of rooms will be checked with a counter.
 
+Oct 22:
+We’ve created a Ticket class with a date attribute so that visitors are able to buy a one-pass ticket for a particular date of their choosing.
+We removed the Shift class and added startDate and endDate attributes in the TimePeriod class so as to allow the museum software system to check if a ticket purchase is valid by checking for if the museum is closed. Also since using integers and military time notation is bad practice, we decided it would be best to use Date objects.
+
+
