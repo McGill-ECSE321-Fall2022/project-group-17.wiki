@@ -6,7 +6,7 @@
   * [Non Functional requirements](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#non-functional--requirements)
 * [Use-case diagrams](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagrams)
   * [Use-case diagram for FR1](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr1)
-  * [Use-case diagram for FR1](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr3)
+  * [Use-case diagram for FR3](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr3)
   * [Use-case diagram for FR5](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr5)
   * [Use-case diagram for FR7](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr7)
   * [Use-case diagram for FR8](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr8)
@@ -130,12 +130,12 @@
 ### Move artwork alternatives:
 
 5a. The room selected to move artwork is at full capacity
-5a1. The system will display a pop-up that says room is at full capacity 
-5a2. Go back to step 2  
+5a1. The system will display a pop-up that says that the room is at full capacity
+5a2. Go back to step 2
 
 4b. Staff selects artwork from room
 5b. Staff selects storage room
-5b1. The system skips step 5 and goes straight to step 6 
+5b1. The system skips step 5 and goes straight to step 6
 
 ## Use-case diagram for FR5
 
