@@ -105,6 +105,36 @@
   2b.7 The user enters their new password.  
   2b.8 Go back to step 1.
 
+## USe-case diagram for FR3
+
+**Requirement:** The museum software system shall allow the (museum staff) employee to move artwork from a room/storage.
+
+### Diagram: 
+
+![image](https://user-images.githubusercontent.com/97411303/197849920-bca011c3-f939-4a63-a1e2-2e9a3e7a74fb.jpg)
+
+### Scenario
+ - Actors: Staff of the museum
+ - Goal: Move an artwork from one room/storage to another
+
+### Move artwork main success scenario:
+1. Staff logs into museum software system 
+2. Staff views list of artwork 
+3. Staff selects artwork to move 
+4. Staff selects room/storage to put artwork in 
+5. System validates that the room has remaining capacity 
+6. System removes artwork from previous room/storage and adds it to new room/storage 
+7. System updates the status of artwork from on display to in storage if artwork moved from room to storage or from in storage to on display if artwork moved from storage to room. 
+
+### Move artwork alternatives:
+
+5a. The room selected to move artwork is at full capacity 
+5a1. The system will display a pop-up that says room is at full capacity 
+5a2. Go back to step 2  
+
+4b. Staff selects artwork from room
+5b. Staff selects storage room  
+5b1. The system skips step 5 and goes straight to step 6 
 
 ## Use-case diagram for FR5
 
