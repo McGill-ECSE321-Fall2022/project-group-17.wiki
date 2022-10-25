@@ -25,7 +25,7 @@
 |         Name         | Contributions                                            | Effort (hours) |
 | :------------------: | -------------------------------------------------------- | :------------: |
 |       Siger Ma       | Requirements, use-case diagram and scenario for FR5, UML class diagram, setup for Gradle, Spring, database and CI workflow, JPA annotations, CRUD repos. |       26      |
-|     Victor Zhao      | Requirements, use-case diagram/FR8 scenario, UML diagram, setup for database, CRUD repos |       14    |
+|     Victor Zhao      | Requirements, use-case diagram/FR8 scenario, UML diagram, setup for database, CRUD repos |       15    |
 |     Zahra Landou     | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
 |      Eric Joung      | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
 | Kieyan Mamiche Afara | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
