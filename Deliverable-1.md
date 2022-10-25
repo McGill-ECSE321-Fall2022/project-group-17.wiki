@@ -349,16 +349,14 @@ The main purpose of this meeting is to review our domain model and generate its 
 |3. Generate Java code from finalized Umple class diagram.|3. Generated Java model from Umple Code in branch ‘issue32’.|
 |4. Worked on continuous integration.|4. Continuous integration workflow was implemented, but some errors and issues persist. A question was asked for this on the Discussion Boards on myCourses and we are waiting for an answer.|
 
-###  Goal for next meeting
-1. Learn how to use CrudRepository interface. 
-2. Learn how to write proper Springboot tests for persistence layer. 
-3. Assign test cases to each team member.
-
-### Roles & Responsibilities in the meantime
-**Everyone:** Look into the CrudRepository interface. Look into how to write Springboot tests.
+### Tasks Left
+* JPA annotations
+* CRUD repositories
+* Finalize persistence layer
+* Test persistence layer
 
 ### Next date of meeting
-The next meeting will begin on **to be determined**.
+No next meeting. The rest of the tasks can be completed individually after dividing them.
 
 # Key Design Decisions
 
