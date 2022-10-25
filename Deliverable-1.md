@@ -6,6 +6,7 @@
   * [Non Functional requirements](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#non-functional--requirements)
 * [Use-case diagrams](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagrams)
   * [Use-case diagram for FR1](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr1)
+  * [Use-case diagram for FR1](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr3)
   * [Use-case diagram for FR5](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr5)
   * [Use-case diagram for FR7](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr7)
   * [Use-case diagram for FR8](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr8)
