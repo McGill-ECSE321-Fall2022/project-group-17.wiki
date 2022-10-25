@@ -128,12 +128,12 @@
 
 ### Move artwork alternatives:
 
-5a. The room selected to move artwork is at full capacity 
+5a. The room selected to move artwork is at full capacity
 5a1. The system will display a pop-up that says room is at full capacity 
 5a2. Go back to step 2  
 
 4b. Staff selects artwork from room
-5b. Staff selects storage room  
+5b. Staff selects storage room
 5b1. The system skips step 5 and goes straight to step 6 
 
 ## Use-case diagram for FR5
