@@ -217,11 +217,11 @@
 ### Alternative paths
 
 2a. Staff tries to move an artwork from room/storage to loan/storage.
-2b. Staff receives a loan request from a visitor.
+2b. Staff receives a loan request for an artwork.
 3a. Staff is unable to move the artwork to another room.  
-3a.1. The artwork status remains the same on the website. 
+3a.1 The artwork status remains the same on the website. 
 3b. Staff rejects the loan request.
-3b.1. The artwork status remains the same on the website.
+3b.1. The artwork status remains the same on  the website.
 
 ## Use-case diagram for FR8
 
