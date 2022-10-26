@@ -106,7 +106,7 @@
   2b.7 The user enters their new password.  
   2b.8 Go back to step 1.
 
-## USe-case diagram for FR3
+## Use-case diagram for FR3
 
 **Requirement:** The museum software system shall allow the (museum staff) employee to move artwork from a room/storage.
 
@@ -199,13 +199,17 @@
 
 **Requirement:** The museum software system shall allow the (museum staff) employee to update the status of whether the artwork is on loan, on display or in storage
 
+### Diagram:
+
+![image](https://user-images.githubusercontent.com/97474246/197576585-3886ef1c-e8e9-44ee-8790-eb9a4c25da1b.png)
+
 ### Scenario
 - Actor: museum staff(manager and employer).
 - Goal: Update the status of an artwork.
 
-![image](https://user-images.githubusercontent.com/97474246/197576585-3886ef1c-e8e9-44ee-8790-eb9a4c25da1b.png)
+### Steps for the main scenario
 
-
+### Alternative scenario
 
 ## Use-case diagram for FR8
 
