@@ -285,7 +285,7 @@
 
 # UML Class Diagram
 
-![ECSE 321 - UML](https://user-images.githubusercontent.com/57853339/197407508-7c9f5f2d-d01b-499e-a808-d002c55e1e25.png)
+![ECSE 321 - UML](https://user-images.githubusercontent.com/76463370/198129116-7040603f-42db-4bcb-bdc3-bd374c16eac6.png)
 
 # Meeting Minutes
 
