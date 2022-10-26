@@ -209,7 +209,19 @@
 
 ### Steps for the main scenario
 
-### Alternative scenario
+1. Staff logs into the museum software system.
+2. Staff performs an action to change the location of an artwork.
+3. Staff successfully moves the artwork to another room/storage or accepts the loan request.
+4. Depending on the action performed, the museum software system changes the artwork status to "on display", "in storage" or "on loan" on the website.
+
+### Alternative paths
+
+2a. Staff tries to move an artwork from room/storage to loan/storage.
+2b. Staff receives a loan request from a visitor.
+3a. Staff is unable to move the artwork to another room.  
+3a.1 The artwork status remains the same on the website. 
+3b. Staff rejects the loan request.
+3b.1. The artwork status remains the same on the website.
 
 ## Use-case diagram for FR8
 
