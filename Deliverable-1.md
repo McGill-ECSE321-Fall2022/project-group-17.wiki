@@ -27,7 +27,7 @@
 | :------------------: | -------------------------------------------------------- | :------------: |
 |       Siger Ma       | Requirements, use-case diagram and scenario for FR5, UML class diagram, setup for Gradle, Spring, database and CI workflow, JPA annotations, CRUD repos. |       26      |
 |     Victor Zhao      | Requirements, use-case diagram/FR8 scenario, UML diagram, setup for database, CRUD repos, JPA annotations, persistence tests |       15.5    |
-|     Zahra Landou     | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
+|     Zahra Landou     | Requirements, use-case diagram and scenario for FR7, UML diagram, CRUD repos, |       10.3        |
 |      Eric Joung      | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
 | Kieyan Mamiche Afara | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
 |      Kevin Luo       | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
