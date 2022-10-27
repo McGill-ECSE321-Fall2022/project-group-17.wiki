@@ -30,7 +30,7 @@
 |     Zahra Landou     | Requirements, use-case diagram and scenario for FR7, UML diagram, CRUD repos, persistence tests for Loan |       16.3        |
 |      Eric Joung      | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
 | Kieyan Mamiche Afara | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
-|      Kevin Luo       | Requirements, use-case diagram and scenario for FR1, UML diagram, Umple, |       26        |
+|      Kevin Luo       | Requirements, use-case diagram and scenario for FR1, UML diagram, Umple, testing artwork repository, worked on the museum system repository but we decided to remove at the end|       26        |
 
 # Requirements
 
