@@ -70,7 +70,7 @@
 
 ## Use-case diagram for FR1
 
-**Requirement:** The museum software system shall allow the user to login to their account by entering a unique username and password.  
+**Requirement:** The museum software system shall allow the user to login to their account by entering a unique username and password containing at least 8 characters composed of at least 4 numbers and 2 upper case letters and 2 lower case letters.  
 
 ![image](https://user-images.githubusercontent.com/91026604/195999827-923a373b-33fa-4329-89d7-4402d09cb0c3.png)
 
