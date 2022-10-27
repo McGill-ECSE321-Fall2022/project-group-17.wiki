@@ -25,7 +25,7 @@
 
 |         Name         | Contributions                                            | Effort (hours) |
 | :------------------: | -------------------------------------------------------- | :------------: |
-|       Siger Ma       | Requirements, use-case diagram and scenario for FR5, UML class diagram, setup for Gradle, Spring, database and CI workflow, JPA annotations, CRUD repos. |       35      |
+|       Siger Ma       | Requirements, use-case diagram and scenario for FR5, UML class diagram, setup for Gradle, Spring, database and CI workflow, JPA annotations, CRUD repos, persistence testing for Schedule, TimePeriod and ScheduleOfTimePeriod repositories. |       35      |
 |     Victor Zhao      | Requirements, use-case diagram/FR8 scenario, UML diagram, setup for database, CRUD repos, JPA annotations, persistence tests for Room and Ticket |       19    |
 |     Zahra Landou     | Requirements, use-case diagram and scenario for FR7, UML diagram, CRUD repos, persistence tests for Loan |       16.3        |
 |      Eric Joung      | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |       0        |
