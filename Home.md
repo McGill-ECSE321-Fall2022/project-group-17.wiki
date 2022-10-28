@@ -1,6 +1,12 @@
-Welcome to the project-group-17 wiki!
+Welcome to this project's wiki!
 
 We have been tasked to create a website for the Rougon-Macquart Museum!
+
+> **Course name:** ECSE 321
+>
+> **Term:** Fall 2022
+>
+> **Team number:** 17
 
 # Description
 
