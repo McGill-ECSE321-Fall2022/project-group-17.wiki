@@ -30,6 +30,7 @@ This project aims to develop a website for a museum such that it offers better s
 ### [Team](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki#team)
 ---
 ## [Deliverable 1](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1)
+### [Role Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#role-table)
 ### [Effort Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#effort-table)
 ### [Requirements](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#requirements)
 * #### [Functional requirements](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#functional--requirements)
