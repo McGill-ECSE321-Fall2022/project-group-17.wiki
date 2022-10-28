@@ -7,6 +7,7 @@
 
 # [1️⃣ Deliverable 1](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1)
 
+* [Role Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#role-table)
 * [Effort table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#effort-table)
 * [Requirements](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#requirements)
 * [Use-Case Diagrams](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagrams)
