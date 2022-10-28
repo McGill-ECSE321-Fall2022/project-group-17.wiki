@@ -1,5 +1,6 @@
 # Table of Contents
 
+* [Role Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#role-table)
 * [Effort Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#effort-table)
 * [Requirements](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#requirements)
   * [Functional requirements](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#functional--requirements)
@@ -20,6 +21,17 @@
 * [Key Design Decisions](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#key-design-decisions)
 
 ---
+
+# Role Table
+
+|         Name         | Roles                                              |
+| :------------------: | -------------------------------------------------- |
+|       Siger Ma       | Manager, Modeling, Testing, Reviewing, Documenting |
+|     Victor Zhao      | Modeling, Testing, Reviewing, Documenting          |
+|     Zahra Landou     | Modeling, Testing                                  |
+|      Eric Joung      | Modeling, Testing                                  |
+| Kieyan Mamiche Afara | Modeling, Testing                                  |
+|      Kevin Luo       | Modeling, Testing, Reviewing                       |
 
 # Effort Table
 
