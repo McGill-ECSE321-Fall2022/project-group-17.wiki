@@ -22,7 +22,7 @@
 
 ---
 
-### Role Table
+# Role Table
 
 |         Name         | Roles                                              |
 | :------------------: | -------------------------------------------------- |
@@ -33,7 +33,7 @@
 | Kieyan Mamiche Afara | Modeling, Testing                                  |
 |      Kevin Luo       | Modeling, Testing, Reviewing                       |
 
-### Effort Table
+# Effort Table
 
 |         Name         | Contributions                                            | Effort (hours) |
 | :------------------: | -------------------------------------------------------- | :------------: |
@@ -44,9 +44,9 @@
 | Kieyan Mamiche Afara | Requirements, use-case diagram and scenario for FR10, UML diagram, persistence testing for Museum and Visitor |       18        |
 |      Kevin Luo       | Requirements, use-case diagram and scenario for FR1, UML diagram, Umple, testing artwork repository, worked on the museum system repository but we decided to remove at the end|       26        |
 
-### Requirements
+# Requirements
 
-#### Functional  requirements  
+## Functional  requirements  
 **FR1**. The museum software system shall allow the user to login to their account by entering a unique username and password.  
 
 **FR2**. The museum software system shall generate an employee user account and display its information for the manager to see when he enters the details of a new hire.  
@@ -67,7 +67,7 @@
 
 **FR10**. The museum software system shall allow the manager to edit employees' schedules and notify the employee of their schedule change.  
 
-#### Non Functional  requirements
+## Non Functional  requirements
 **NFR1**. The museum software system be able to display a minimum of 9 artworks without performance deterioration.  
 
 **NFR2**. The museum software system shall be easy to navigate for visitors such that all visitor actions are available within one click from the main page.  
@@ -78,11 +78,13 @@
 
 **NFR5**. The museum software system shall send a sign up confirmation email to the visitor within 3 minutes. 
 
-### Use-case diagrams
+# Use-case diagrams
 
-#### Use-case diagram for FR1
+## Use-case diagram for FR1
 
 **Requirement:** The museum software system shall allow the user to login to their account by entering a unique username and password containing at least 8 characters composed of at least 4 numbers and 2 upper case letters and 2 lower case letters.  
+
+### Diagram
 
 ![image](https://user-images.githubusercontent.com/91026604/195999827-923a373b-33fa-4329-89d7-4402d09cb0c3.png)
 
