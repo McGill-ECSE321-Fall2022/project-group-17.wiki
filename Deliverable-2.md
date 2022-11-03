@@ -2,23 +2,7 @@
 
 * [Role Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#role-table)
 * [Effort Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#effort-table)
-* [Requirements](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#requirements)
-  * [Functional requirements](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#functional--requirements)
-  * [Non Functional requirements](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#non-functional--requirements)
-* [Use-case diagrams](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagrams)
-  * [Use-case diagram for FR1](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr1)
-  * [Use-case diagram for FR3](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr3)
-  * [Use-case diagram for FR5](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr5)
-  * [Use-case diagram for FR7](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr7)
-  * [Use-case diagram for FR8](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr8)
-  * [Use-case diagram for FR10](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr10)
-* [UML Class Diagram](https://user-images.githubusercontent.com/76463370/198128779-1584d28b-7429-487f-b6b7-172f194748b4.png)
-* [Meeting Minutes](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#meeting-minutes)
-  * [Minutes of Meeting 1](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#minutes-of-meeting-1)
-  * [Minutes of Meeting 2](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#minutes-of-meeting-2)
-  * [Minutes of Meeting 3](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#minutes-of-meeting-3)
-  * [Minutes of Meeting 4](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#minutes-of-meeting-4)
-* [Key Design Decisions](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#key-design-decisions)
+
 
 ---
 
@@ -26,12 +10,12 @@
 
 |         Name         | Roles                                              |
 | :------------------: | -------------------------------------------------- |
-|       Siger Ma       | Manager, Modeling, Testing, Reviewing, Documenting |
-|     Victor Zhao      | Modeling, Testing, Reviewing, Documenting          |
-|     Zahra Landou     | Modeling, Testing                                  |
-|      Eric Joung      | Modeling, Testing                                  |
-| Kieyan Mamiche Afara | Modeling, Testing                                  |
-|      Kevin Luo       | Modeling, Testing, Reviewing                       |
+|       Siger Ma       |  |
+|     Victor Zhao      |          |
+|     Zahra Landou     |                              |
+|      Eric Joung      |                                 |
+| Kieyan Mamiche Afara |                              |
+|      Kevin Luo       |                      |
 
 # Effort Table
 
