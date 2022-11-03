@@ -14,3 +14,5 @@
 * [UML Class Diagram](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#uml-class-diagram)
 * [Meeting Minutes](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#meeting-minutes)
 * [Key Design Decisions](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#key-design-decisions)
+
+# [2️⃣ Deliverable 2](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-2)
