@@ -1,8 +1,7 @@
 # Table of Contents
 
-* [Role Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-2##role-table)
+* [Role Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-2#role-table)
 * [Effort Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-2#effort-table)
-
 
 ---
 
@@ -17,7 +16,7 @@
 | Kieyan Mamiche Afara |          |
 |      Kevin Luo       |          |
 
-# Effort Table
+## Effort Table
 
 |         Name         | Contributions                                            | Effort (hours) |
 | :------------------: | -------------------------------------------------------- | :------------: |
@@ -28,7 +27,7 @@
 | Kieyan Mamiche Afara |  |             |
 |      Kevin Luo       |  |             |
 
-# Meeting Minutes
+## Meeting Minutes
 # Key Design Decisions
 
 
