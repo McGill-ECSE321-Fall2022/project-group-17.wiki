@@ -5,7 +5,7 @@
 
 ---
 
-### Role Table
+# Role Table
 
 |         Name         | Roles                                              |
 | :------------------: | -------------------------------------------------- |
@@ -16,7 +16,7 @@
 | Kieyan Mamiche Afara |          |
 |      Kevin Luo       |          |
 
-### Effort Table
+# Effort Table
 
 |         Name         | Contributions                                            | Effort (hours) |
 | :------------------: | -------------------------------------------------------- | :------------: |
@@ -27,7 +27,7 @@
 | Kieyan Mamiche Afara |  |             |
 |      Kevin Luo       |  |             |
 
-### Meeting Minutes
-### Key Design Decisions
+# Meeting Minutes
+# Key Design Decisions
 
 
