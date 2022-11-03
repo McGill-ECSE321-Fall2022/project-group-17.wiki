@@ -50,3 +50,4 @@ This project aims to develop a website for a museum such that it offers better s
 * #### [Minutes of Meeting 4](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#minutes-of-meeting-4)
 ### [Key Design Decisions](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#key-design-decisions)
 ---
+## [Deliverable 2](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-2)
