@@ -28,6 +28,6 @@
 |      Kevin Luo       |  |             |
 
 ## Meeting Minutes
-# Key Design Decisions
+### Key Design Decisions
 
 
