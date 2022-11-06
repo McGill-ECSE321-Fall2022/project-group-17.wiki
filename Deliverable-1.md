@@ -12,7 +12,7 @@
   * [Use-case diagram for FR7](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr7)
   * [Use-case diagram for FR8](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr8)
   * [Use-case diagram for FR10](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#use-case-diagram-for-fr10)
-* [UML Class Diagram](https://user-images.githubusercontent.com/76463370/198128779-1584d28b-7429-487f-b6b7-172f194748b4.png)
+* [UML Class Diagram](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#uml-class-diagram)
 * [Meeting Minutes](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#meeting-minutes)
   * [Minutes of Meeting 1](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#minutes-of-meeting-1)
   * [Minutes of Meeting 2](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-1#minutes-of-meeting-2)
