@@ -20,7 +20,7 @@
 
 |         Name         | Contributions                                            | Effort (hours) |
 | :------------------: | -------------------------------------------------------- | :------------: |
-|       Siger Ma       |  |      4       |
+|       Siger Ma       |  |      9       |
 |     Victor Zhao      |  |      12.5       |
 |     Zahra Landou     |  |             |
 |      Eric Joung      |  |             |
