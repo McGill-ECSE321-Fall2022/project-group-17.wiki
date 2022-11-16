@@ -22,7 +22,7 @@
 | :------------------: | -------------------------------------------------------- | :------------: |
 |       Siger Ma       |  |      22       |
 |     Victor Zhao      |  |      34       |
-|     Zahra Landou     |  |      18       |
+|     Zahra Landou     |  |      28       |
 |      Eric Joung      |  |             |
 | Kieyan Mamiche Afara |  |             |
 |      Kevin Luo       |  |             |
