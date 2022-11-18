@@ -21,7 +21,7 @@
 |         Name         | Contributions                                            | Effort (hours) |
 | :------------------: | -------------------------------------------------------- | :------------: |
 |       Siger Ma       |  |      22       |
-|     Victor Zhao      |  |      34       |
+|     Victor Zhao      |  |      40       |
 |     Zahra Landou     |  |      28       |
 |      Eric Joung      |  |             |
 | Kieyan Mamiche Afara |  |             |
