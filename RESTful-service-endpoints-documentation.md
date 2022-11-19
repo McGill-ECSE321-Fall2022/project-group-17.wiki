@@ -78,4 +78,7 @@
 | POST | `employee/edit/{id}` | editEmployeeInformation | method to update employee info | HttpServletRequest request: a wrapper to help with http requests <br/> @PathVariable long id: the id of the employee <br/> @RequestBody Map<String, String> updatedEmployeeCredential: A map of the new employee credentials | ResponseEntity<?> <br/> <ul><li>success: 200, EmployeeDto </li> <li> failure: 400 </li></ul> | 
 | PUT | `manager/edit/{id}` | editManagerInformation | method to update manager info | HttpServletRequest request: a wrapper to help with http requests <br/> @PathVariable long id: the id of the manager <br/> @RequestBody Map<String, String> updatedManagerCredential: A map of the new manager credentials | ResponseEntity<?> <br/> <ul><li>success: 200, ManagerDto </li> <li> failure: 400 </li></ul> | 
 
-
+## LoanRestController
+| Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
+| :-----------:|---------| ----------| -----------------| -----| ------ |
+| GET | `/loan/{loanId}` <br/> `/loan/{loanId}/` | getLoanById | get a loan by ID | @PathVariable("loanId") long id: id of loan | ResponseEntity<?> <br/> <ul><li>success: 200, Loandto</li> <li> failure: 404</li> </ul> |
