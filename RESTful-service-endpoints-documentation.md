@@ -85,3 +85,4 @@
 | GET | `/loans` <br/> `/loans/` | getLoans | get all loans |  | ResponseEntity<?> <br/> <ul><li>success: 302, List&lt;LoanDto&gt;</li> <li> failure: 404</li> </ul> |
 | PUT | `/putLoan` <br/> `/putLoan/` | putLoan | method to update loan | @RequestBody LoanDto loanDto | ResponseEntity<?> <br/> <ul><li>success: 200, LoanDto </li> <li> failure: 400 </li></ul> |
 | POST | `/postLoan` <br/> `/postLoan/ `| postLoan | method to create a new loan |  @RequestBody LoanDto loanDto | ResponseEntity<?> <br/> <ul><li>success: 201, LoanDto </li> <li> failure: 400 </li></ul> | 
+| DELETE | `/deleteLoan/{loanId}` <br/> `/deleteLoan/{loanId}/` | deleteLoan | delete a loan | @PathVariable("loanId") Long loanId: id of artwork| ResponseEntity<?> <br/> <ul><li>success: 200, LoanDto </li> <li> failure: 400 </li></ul>| 
