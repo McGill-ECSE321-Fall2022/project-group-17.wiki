@@ -16,23 +16,23 @@ Refer to [Setup.md](https://github.com/McGill-ECSE321-Fall2022/project-group-17/
 
 |         Name         | Roles                                              |
 | :------------------: | -------------------------------------------------- |
-|       Siger Ma       |          |
+|       Siger Ma       |     Responsible for pull requests, Room, parts of Artwork, parts of Employee. Wrote service classes, controller classes, unit tests and integration tests.       |
 |     Victor Zhao      |     Responsible for Museum, Employee and Scheduling. Wrote service classes, controller classes, unit tests and integration tests. Documented.     |
-|     Zahra Landou     |          |
-|      Eric Joung      |          |
+|     Zahra Landou     |     Responsible for parts Artwork and Ticket. Wrote service classes, controller classes, unit tests and integration tests.     |
+|      Eric Joung      |     Responsible for Loan. Wrote service classes, controller classes, units tests and integration tests.     |
 | Kieyan Mamiche Afara |     Responsible for parts of Artwork and Room. Wrote service classes, controller classes, unit tests and integration tests. Documented.     |
-|      Kevin Luo       |          |
+|      Kevin Luo       |     Responsible for Authentication and Registration. Wrote service classes, controller classes, unit tests and integration tests. Documented.     |
 
 # Effort Table
 
 |         Name         | Contributions                                            | Effort (hours) |
 | :------------------: | -------------------------------------------------------- | :------------: |
-|       Siger Ma       |  |      30       |
-|     Victor Zhao      |  |      46       |
+|       Siger Ma       |  |      40       |
+|     Victor Zhao      |  |      50       |
 |     Zahra Landou     |  |      28       |
 |      Eric Joung      |  |             |
 | Kieyan Mamiche Afara |  |      34       |
-|      Kevin Luo       |  |             |
+|      Kevin Luo       |  |     41      |
 
 
 # Meeting Minutes
