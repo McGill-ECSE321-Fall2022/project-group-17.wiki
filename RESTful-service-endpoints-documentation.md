@@ -63,5 +63,7 @@
 
 ## AuthenticationController
 ## RegistrationRestController
+| Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
+| :-----------:|---------| ----------| -----------------| -----| ------ |
 | GET | `/employee/{id}` <br/> `/employee/{id}/` | getEmployee | get an employee by ID | @PathVariable("id") long id: id of employee | ResponseEntity<?> <br/> <ul><li>success: 200, EmployeeDto</li> <li> failure: 404</li> </ul> |
 
