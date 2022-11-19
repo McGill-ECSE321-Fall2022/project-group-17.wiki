@@ -31,7 +31,7 @@ Refer to [Setup.md](https://github.com/McGill-ECSE321-Fall2022/project-group-17/
 |     Victor Zhao      |  |      46       |
 |     Zahra Landou     |  |      28       |
 |      Eric Joung      |  |             |
-| Kieyan Mamiche Afara |  |      30       |
+| Kieyan Mamiche Afara |  |      34       |
 |      Kevin Luo       |  |             |
 
 
