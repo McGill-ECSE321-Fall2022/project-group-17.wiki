@@ -16,11 +16,11 @@
 | GET | `/museums` <br/> `/museums/` | getAllMuseums | get all museums | NA | ResponseEntity<?> <br/> <ul><li>success: 200, List&lt;MuseumDto&gt; </li> <li> failure: 400 </ul> |
 
 
-
-
-
 ## SchedulingRestController
 
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
-| :-----------:|:---------:| :----------:| :-----------------:| :-----:| ------ |
+| :-----------:|---------| ----------| -----------------| -----| ------ |
+| GET | `/employee/schedule/{id}` <br/> `/employee/schedule/{id}/`| getScheduleByEmployee | get an employee's schedule by employee ID | @PathVariable("id") long id: id of the employee | ResponseEntity<?> <br/> <ul><li>success: 200, ScheduleDto </li> <li> failure: 404 </ul> |
+| GET | `/employee/shifts/{id}` <br/> `/employee/shifts/{id}/`| getAllShiftsByEmployee | get all employee's shifts | @PathVariable("id") long id: id of the employee | ResponseEntity<?> <br/> <ul><li>success: 200, List<TimePeriodDto> </li> <li> failure: 404 </ul> |
+
 
