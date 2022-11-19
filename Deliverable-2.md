@@ -20,7 +20,7 @@ Refer to [Setup.md](https://github.com/McGill-ECSE321-Fall2022/project-group-17/
 |     Victor Zhao      |     Responsible for Museum, Employee and Scheduling. Wrote service classes, controller classes, unit tests and integration tests. Documented.     |
 |     Zahra Landou     |          |
 |      Eric Joung      |          |
-| Kieyan Mamiche Afara |          |
+| Kieyan Mamiche Afara |     Responsible for parts of Artwork and Room. Wrote service classes, controller classes, unit tests and integration tests. Documented.     |
 |      Kevin Luo       |          |
 
 # Effort Table
@@ -31,7 +31,7 @@ Refer to [Setup.md](https://github.com/McGill-ECSE321-Fall2022/project-group-17/
 |     Victor Zhao      |  |      46       |
 |     Zahra Landou     |  |      28       |
 |      Eric Joung      |  |             |
-| Kieyan Mamiche Afara |  |             |
+| Kieyan Mamiche Afara |  |      30       |
 |      Kevin Luo       |  |             |
 
 
