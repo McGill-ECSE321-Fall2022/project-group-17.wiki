@@ -29,6 +29,7 @@
 | DELETE | `/shift/delete/{id}` <br/> `/shift/delete/{id}/` | deleteTimePeriod | delete a timeperiod | @PathVariable("id") long id: id of the timeperiod | ResponseEntity<?> <br/> <ul><li>success: 200, TimePeriodDto</li> <li> failure: 404 </ul> |
 | POST | `/shift/edit/{id}` <br/> `/shift/edit/{id}/` | editTimePeriod | edit a timeperiod | @PathVariable("id") long id: id of the timeperiod <br/> @RequestBody TimePeriodDto timePeriodDto: timeperioddto that contains the fields that we want the timeperiod to change to  | ResponseEntity<?> <br/> <ul><li>success: 200, TimePeriodDto</li> <li> failure: 404 </ul> |
 | POST | `/employee/{employeeId}/add/shift/{tpId}` <br/> `/employee/{employeeId}/add/shift/{tpId}/` | addTimePeriodToEmployeeSchedule | add a time period to an employee's schedule | @PathVariable("employeeId") long employeeId : id of the employee <br/> @PathVariable("tpId") long tpId: id of the timeperiod | ResponseEntity<?> <br/> <ul><li>success: 200, EmployeeDto</li> <li> failure: 404 </ul> |
+| DELETE | `/employee/{employeeId}/remove/shift/{tpId}` <br/> `/employee/{employeeId}/remove/shift/{tpId}/` | deleteTimePeriodFromEmployeeSchedule | remove a time period from employee's schedule | ResponseEntity<?> <br/> <ul><li>success: 200, "Shift deleted"</li><li>failure: 400</ul> | 
 
 
 
