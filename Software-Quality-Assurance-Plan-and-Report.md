@@ -1,11 +1,29 @@
-
 ## Test coverage criteria
 
-Our team aims to achieve 75% in both method coverage and line coverage. 
-To do so, we used use Mockito to perform white-box unit testing on all our business methods. Then, using IntelliJ, we ran our tests with coverage to know whether or not we've achieved our objectives.
+Our team aims to achieve 75% in method coverage and line coverage.
+To do so, we used Mockito to perform white-box unit testing on all our business methods. Then, using IntelliJ, we ran our tests with coverage to determine whether we've achieved our objectives.
 
-## Test coverage achieved
+### Persistence layer
+
+We wrote a series of methods in the CRUD repositories to test the persistence layer. We then tested all the methods created to check if they adequately stored items in the database. To do so, we created instances of the items we wanted to store in the database. Following that, we verify if the values stored in the database correspond to those we assigned in the created instance. 
+
+#### Test coverage achieved for integration tests
+
+
+### Service Layer
+
+We used Mockito to mock objects to test the service layer instead of storing them in our database. At the beginning of the service tests, we created the mock objects needed to test our Service classes. Following that, we tested each of the service methods written all the successes and failures for each method. For the success cases, after invoking the methods being tested, we verify that the method's output corresponds to our expected outputs. As for the failure cases, we test if the failure message is correct.
+
+#### Test coverage achieved for integration tests
+
+### Integration Test
+
+To test the integration layer, we created methods to test each endpoint's success and failure cases. For success cases, to test the validity of the endpoint outputs, we compared its outputs with an expected output. As for the failure cases, we tested if the error message in the response body corresponds to the expected error message.
+
+#### Test coverage achieved for integration tests
+
 TBD
 
 ## Other means of quality assurance
-TBD 
+
+TBD
