@@ -13,7 +13,7 @@
 |         Name         | Roles                                              |
 | :------------------: | -------------------------------------------------- |
 |       Siger Ma       |          |
-|     Victor Zhao      |          |
+|     Victor Zhao      |     Responsible for Museum, Employee and Scheduling. Wrote service classes, controller classes, unit tests and integration tests. Documented.     |
 |     Zahra Landou     |          |
 |      Eric Joung      |          |
 | Kieyan Mamiche Afara |          |
