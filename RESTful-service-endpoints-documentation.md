@@ -64,6 +64,7 @@
 ## AuthenticationController
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
 | :-----------:|---------| ----------| -----------------| -----| ------ |
+| POST | `/login` | login | method to login a user | HttpServletRequest request: a wrapper to help with http requests <br/> @RequestBody MuseumUserDto museumUser : A MuseumUserDto object to login the user | ResponseEntity<?> <br/> <ul><li>success: 200, String </li> <li> failure: 400 </li></ul> | 
 
 ## RegistrationRestController
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
