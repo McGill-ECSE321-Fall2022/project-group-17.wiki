@@ -69,5 +69,5 @@
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
 | :-----------:|---------| ----------| -----------------| -----| ------ |
 | GET | `/employee/{id}` <br/> `/employee/{id}/` | getEmployee | get an employee by ID | @PathVariable("id") long id: id of employee | ResponseEntity<?> <br/> <ul><li>success: 200, EmployeeDto</li> <li> failure: 404</li> </ul> |
-| POST | `/visitor/register` <br/> `/visitor/register/` | registerVisitor | register a new visitor by creating a new visitor account | HttpServletRequest request: a post request <br/> @RequestBody VisitorDto visitor: a VisitorDto object which contains the informated needed to create a new visitor account | ResponseEntity<?> <br/> <ul><li>success: 200, VisitorDto </li> <li> failure: 400 </li></ul> | 
+| POST | `/visitor/register` <br/> `/visitor/register/` | registerVisitor | register a new visitor by creating a new visitor account | HttpServletRequest request: a post request <br/> @RequestBody VisitorDto visitor: a VisitorDto object which contains the information needed to create a new visitor account | ResponseEntity<?> <br/> <ul><li>success: 200, VisitorDto </li> <li> failure: 400 </li></ul> | 
 
