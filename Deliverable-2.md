@@ -1,5 +1,6 @@
 # Table of Contents
 
+* [To Run the Application](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-2#to-run-the-application)
 * [Role Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-2#role-table)
 * [Effort Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-2#effort-table)
 * [Meeting Minutes](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-2#meeting-minutes)
@@ -7,6 +8,9 @@
 
 
 ---
+# To Run the Application
+Refer to [Setup.md](https://github.com/McGill-ECSE321-Fall2022/project-group-17/blob/main/Setup.md)
+
 
 # Role Table
 
