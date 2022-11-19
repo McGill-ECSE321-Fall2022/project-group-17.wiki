@@ -81,4 +81,5 @@
 ## LoanRestController
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
 | :-----------:|---------| ----------| -----------------| -----| ------ |
-| GET | `/loan/{loanId}` <br/> `/loan/{loanId}/` | getLoanById | get a loan by ID | @PathVariable("loanId") long id: id of loan | ResponseEntity<?> <br/> <ul><li>success: 200, Loandto</li> <li> failure: 404</li> </ul> |
+| GET | `/loan/{loanId}` <br/> `/loan/{loanId}/` | getLoanById | get a loan by ID | @PathVariable("loanId") long id: id of loan | ResponseEntity<?> <br/> <ul><li>success: 200, LoanDto</li> <li> failure: 404</li> </ul> |
+| GET | `/loans` <br/> `/loans/` | getLoans | get all loans |  | ResponseEntity<?> <br/> <ul><li>success: 302, List&lt;LoanDto&gt</li> <li> failure: 404</li> </ul> |
