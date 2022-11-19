@@ -59,6 +59,7 @@
 | DELETE | `/artwork/{artworkId}` <br/> `/artwork/{artworkId}/` | deleteArtwork | delete an artwork | @PathVariable("artworkId") Long artworkId: id of artwork| ResponseEntity<?> <br/> <ul><li>success: 200, ArtworkDto </li> <li> failure: 400 </li></ul>| 
 | GET | `/getArtworkStatus/{artworkId}` <br/> `/getArtworkStatus/{artworkId}/` | getArtworkStatus | get the status of the artwork (either “loan”, “display”, “storage”) |@PathVariable("artworkId") long artworkId: id of the artwork | ResponseEntity<?> <br/> <ul><li>success: 200, String </li> <li> failure: 400 </li></ul> |
 | GET | `/getNumberOfArtworksInRoom/{roomId}` <br/> `/getNumberOfArtworksInRoom/{roomId}/` | getNumberOfArtworksInRoom | get the number of artworks in a particular room |@PathVariable(“roomId”) long roomId: id of the room | ResponseEntity<?> <br/> <ul><li>success: 200, Integer </li> <li> failure: 400 </li></ul> |
+| POST | `/moveArtworkToRoom/{artworkId}/{roomId}` <br/> `/moveArtworkToRoom/{artworkId}/{roomId}/` | moveArtworkToRoom | move a particular artwork to a particular room | @PathVariable("artworkId") long artworkId: id of the artwork <br/> @PathVariable(“roomId”) long roomId: id of the room | ResponseEntity<?> <br/> <ul><li>success: 200, ArtworkDto </li> <li> failure: 400 </li></ul> |
 
 ## AuthenticationController
 ## RegistrationRestController
