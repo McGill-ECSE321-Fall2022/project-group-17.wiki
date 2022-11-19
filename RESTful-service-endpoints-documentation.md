@@ -2,7 +2,7 @@
 
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
 | :-------------:|:-----------:| :------------:| :-------------------:| :-------:| -------- |
-| GET | `/employee/` <br/> `/employee/` | getAllEmployees | get all employee | HttpServletRequest request | ResponseEntity<?> <br/> <ul><li>success: 200, List&lt;EmployeeDto&gt; </li> <li> failure: 400</li> </ul> |
+| GET | `/employee` <br/> `/employee/` | getAllEmployees | get all employee | HttpServletRequest request | ResponseEntity<?> <br/> <ul><li>success: 200, List&lt;EmployeeDto&gt; </li> <li> failure: 400</li> </ul> |
 | DELETE | `/{employeeId}` <br/> `/{employeeId}/` | deleteEmployee | delete an employee by ID | @PathVariable("employeeId") long employeeId: id of employee | ResponseEntity<?> <br/> <ul><li>success: 200, "Employee deleted" </li> <li> failure: 400 </li></ul> |
 
 ## MuseumRestController
@@ -86,3 +86,10 @@
 | PUT | `/putLoan` <br/> `/putLoan/` | putLoan | method to update loan | @RequestBody LoanDto loanDto | ResponseEntity<?> <br/> <ul><li>success: 200, LoanDto </li> <li> failure: 400 </li></ul> |
 | POST | `/postLoan` <br/> `/postLoan/ `| postLoan | method to create a new loan |  @RequestBody LoanDto loanDto | ResponseEntity<?> <br/> <ul><li>success: 201, LoanDto </li> <li> failure: 400 </li></ul> | 
 | DELETE | `/deleteLoan/{loanId}` <br/> `/deleteLoan/{loanId}/` | deleteLoan | delete a loan | @PathVariable("loanId") Long loanId: id of artwork| ResponseEntity<?> <br/> <ul><li>success: 200, LoanDto </li> <li> failure: 400 </li></ul>| 
+
+## TicketRestController
+
+| Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
+| :-------------:|:-----------:| :------------:| :-------------------:| :-------:| -------- |
+| GET | `/tickets/{visitor}` <br/> `/tickets/{visitor}/` | getTicketsByVisitor | get all tickets possessed by visitor | @PathVariable("visitor") long visitorId : id of visitor | ResponseEntity<?> <br/> <ul><li>success: 200, List<TicketDto> </li> <li> failure: 400</li> </ul> |
+| POST | `/tickets/purchase` <br/> `/tickets/purchase/` | createTickets | create a list of tickets | @RequestBody TicketDto ticketDto,@RequestParam(name = "number") int numberOfTickets | ResponseEntity<?> <br/> <ul><li>success: 201, List<TicketDto> </li> <li> failure: 400 </li></ul> |
