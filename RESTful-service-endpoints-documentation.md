@@ -21,6 +21,14 @@
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
 | :-----------:|---------| ----------| -----------------| -----| ------ |
 | GET | `/employee/schedule/{id}` <br/> `/employee/schedule/{id}/`| getScheduleByEmployee | get an employee's schedule by employee ID | @PathVariable("id") long id: id of the employee | ResponseEntity<?> <br/> <ul><li>success: 200, ScheduleDto </li> <li> failure: 404 </ul> |
-| GET | `/employee/shifts/{id}` <br/> `/employee/shifts/{id}/`| getAllShiftsByEmployee | get all employee's shifts | @PathVariable("id") long id: id of the employee | ResponseEntity<?> <br/> <ul><li>success: 200, List<TimePeriodDto> </li> <li> failure: 404 </ul> |
+| GET | `/employee/shifts/{id}` <br/> `/employee/shifts/{id}/`| getAllShiftsByEmployee | get all employee's shifts by employee ID | @PathVariable("id") long id: id of the employee | ResponseEntity<?> <br/> <ul><li>success: 200, List&lt;TimePeriodDto&gt; </li> <li> failure: 404 </ul> |
+| GET | `/museum/schedule/{id}` <br/> `/museum/schedule/{id}/` | getScheduleByMuseum | get a museum's schedule by museum ID | @PathVariable("id") long id: id of the museum | ResponseEntity<?> <br/> <ul><li>success: 200, ScheduleDto </li> <li> failure: 404 </ul> |
+| GET | `/museum/shifts/{id}` <br/> `/museum/shifts/{id}/` | getAllShiftsByMuseum | get all museum's shifts by museum ID | @PathVariable("id") long id: id of the museum | ResponseEntity<?> <br/> <ul><li>success: 200, List&lt;TimePeriodDto&gt; </li> <li> failure: 404 </ul> |
+| POST | `/shift/create` <br/> `/shift/create/` | createTimePeriod | create a new time period in the database | @RequestBody TimePeriodDto timePeriodDto: time period that we want to create | ResponseEntity<?> <br/> <ul><li>success: 200, TimePeriodDto</li> <li> failure: 400 </ul> |
+| GET | `/shift/{id}` <br/> `/shift/{id}/` | getTimePeriod | get a timeperiod | @PathVariable("id") long id: id of the timeperiod | ResponseEntity<?> <br/> <ul><li>success: 200, TimePeriodDto</li> <li> failure: 404 </ul> |
+| DELETE | `/shift/delete/{id}` <br/> `/shift/delete/{id}/` | deleteTimePeriod | delete a timeperiod | @PathVariable("id") long id: id of the timeperiod | ResponseEntity<?> <br/> <ul><li>success: 200, TimePeriodDto</li> <li> failure: 404 </ul> |
+| POST | `/shift/edit/{id}` <br/> `/shift/edit/{id}/` | editTimePeriod | edit a timeperiod | @PathVariable("id") long id: id of the timeperiod <br/> @RequestBody TimePeriodDto timePeriodDto: timeperioddto that contains the fields that we want the timeperiod to change to  | ResponseEntity<?> <br/> <ul><li>success: 200, TimePeriodDto</li> <li> failure: 404 </ul> |
+| POST | `/employee/{employeeId}/add/shift/{tpId}` <br/> `/employee/{employeeId}/add/shift/{tpId}/` | addTimePeriodToEmployeeSchedule | add a time period to an employee's schedule | @PathVariable("employeeId") long employeeId : id of the employee <br/> @PathVariable("tpId") long tpId: id of the timeperiod | ResponseEntity<?> <br/> <ul><li>success: 200, EmployeeDto</li> <li> failure: 404 </ul> |
+
 
 
