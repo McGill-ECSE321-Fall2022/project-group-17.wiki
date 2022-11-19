@@ -16,23 +16,23 @@ Refer to [Setup.md](https://github.com/McGill-ECSE321-Fall2022/project-group-17/
 
 |         Name         | Roles                                              |
 | :------------------: | -------------------------------------------------- |
-|       Siger Ma       |     Responsible for pull requests, Room, parts of Artwork, parts of Employee. Wrote service classes, controller classes, unit tests and integration tests.       |
-|     Victor Zhao      |     Responsible for Museum, Employee and Scheduling. Wrote service classes, controller classes, unit tests and integration tests. Documented.     |
-|     Zahra Landou     |     Responsible for parts Artwork and Ticket. Wrote service classes, controller classes, unit tests and integration tests.     |
-|      Eric Joung      |     Responsible for Loan. Wrote service classes, controller classes, units tests and integration tests.     |
-| Kieyan Mamiche Afara |     Responsible for parts of Artwork and Room. Wrote service classes, controller classes, unit tests and integration tests. Documented.     |
-|      Kevin Luo       |     Responsible for Authentication and Registration. Wrote service classes, controller classes, unit tests and integration tests. Documented.     |
+|       Siger Ma       |     Manager, Reviewer, Testing, Merging     |
+|     Victor Zhao      |     Manager, Testing, Documenting      |
+|     Zahra Landou     |     Testing     |
+|      Eric Joung      |     Testing     |
+| Kieyan Mamiche Afara |     Testing, Documenting     |
+|      Kevin Luo       |     Testing, Documenting    |
 
 # Effort Table
 
 |         Name         | Contributions                                            | Effort (hours) |
 | :------------------: | -------------------------------------------------------- | :------------: |
-|       Siger Ma       |  |      40       |
-|     Victor Zhao      |  |      50       |
-|     Zahra Landou     |  |      28       |
-|      Eric Joung      |  |             |
-| Kieyan Mamiche Afara |  |      34       |
-|      Kevin Luo       |  |     41      |
+|       Siger Ma       | Responsible for pull requests, Room, parts of Artwork, parts of Employee. Wrote service classes, controller classes, unit tests and integration tests. |      40       |
+|     Victor Zhao      | Responsible for Museum, Employee and Scheduling. Wrote service classes, controller classes, unit tests and integration tests. Documented. |      50       |
+|     Zahra Landou     | Responsible for parts Artwork and Ticket. Wrote service classes, controller classes, unit tests and integration tests. |      28       |
+|      Eric Joung      | Responsible for Loan. Wrote service classes, controller classes, units tests and integration tests. |             |
+| Kieyan Mamiche Afara | Responsible for parts of Artwork and Room. Wrote service classes, controller classes, unit tests and integration tests. Documented. |      34       |
+|      Kevin Luo       | Responsible for Authentication and Registration. Wrote service classes, controller classes, unit tests and integration tests. Documented. |     41      |
 
 
 # Meeting Minutes
