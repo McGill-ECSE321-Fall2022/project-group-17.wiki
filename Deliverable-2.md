@@ -32,6 +32,38 @@
 
 
 # Meeting Minutes
+
+### Minutes 1
+**Date** : November 6, 2022  
+**Time** : 1:50 PM - 4:00 PM  
+**Location** : Trottier, in person  
+**Attendees** : Eric Joung, Zahra Landou, Kieyan Mamiche Afara, Victor Zhao, Siger Ma, Kevin Luo  
+**Purpose of Meeting**: The main purpose of this meeting is to first figure out what to do, then define and assign tasks for all members for Deliverable 2.  
+
+#### Discussion Items
+Better understand what needs to be done this deliverable.  
+To do so, we read past year’s tutorials notes (this year’s notes are not yet available) to better understand what must be implemented on a high-level for this Deliverable.
+
+Define tasks and assign them.  
+Siger went through the project description, our requirements and our use-case diagrams to determine what the features we need to implement are. He then created issues or updated them on the Kanban board. After defining the tasks, we separated them and assigned issues to team members.
+
+#### To-do
+Look into the CrudRepository interface.
+Look into how to write Springboot tests.
+Implement the tasks assigned to them
+
+
 # Key Design Decisions
+
+We decided to add an additional boolean to the Artwork class to indicate if an artwork is on loan or not.
+
+In our service folder, we created a DtoUtility.java file that contains all the helper methods to convert an object to a Dto.
+
+We decided to make the startDate and endDate of the TimePeriodDto class into Strings instead of Timeperiods, because it makes it easier to manipulate and parse in our integration tests.
+
+We decided we would attempt to write a testing suite for integration tests using the TestRestTemplate since it is more complete than just using Postman or curl.
+
+
+
 
 
