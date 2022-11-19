@@ -58,6 +58,7 @@
 | PUT | `/artwork/loanInfo/{artworkId}` <br/> `/artwork/loanInfo/{artworkId}/` | editArtworkLoanInfo | update artwork loan information | @PathVariable("artworkId") Long artworkId: id of artwork to be edited<br/>@RequestParam(name = "isAvailableForLoan") boolean isAvailableForLoan: new availability of artwork<br/>@RequestParam(name = "loanFee", required = false) Double loanFee: new loan fee of artwork | ResponseEntity<?> <br/> <ul><li>success: 200, ArtworkDto </li> <li> failure: 400 </li></ul> | 
 | DELETE | `/artwork/{artworkId}` <br/> `/artwork/{artworkId}/` | deleteArtwork | delete an artwork | @PathVariable("artworkId") Long artworkId: id of artwork| ResponseEntity<?> <br/> <ul><li>success: 200, ArtworkDto </li> <li> failure: 400 </li></ul>| 
 | GET | `/getArtworkStatus/{artworkId}` <br/> `/getArtworkStatus/{artworkId}/` | getArtworkStatus | get the status of the artwork (either “loan”, “display”, “storage”) |@PathVariable("artworkId") long artworkId: id of the artwork | ResponseEntity<?> <br/> <ul><li>success: 200, String </li> <li> failure: 400 </li></ul> |
+| GET | `/getNumberOfArtworksInRoom/{roomId}` <br/> `/getNumberOfArtworksInRoom/{roomId}/` | getNumberOfArtworksInRoom | get the number of artworks in a particular room |@PathVariable(“roomId”) long roomId: id of the room | ResponseEntity<?> <br/> <ul><li>success: 200, Integer </li> <li> failure: 400 </li></ul> |
 
 ## AuthenticationController
 ## RegistrationRestController
