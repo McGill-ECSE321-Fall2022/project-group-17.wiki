@@ -62,6 +62,9 @@
 | POST | `/moveArtworkToRoom/{artworkId}/{roomId}` <br/> `/moveArtworkToRoom/{artworkId}/{roomId}/` | moveArtworkToRoom | move a particular artwork to a particular room | @PathVariable("artworkId") long artworkId: id of the artwork <br/> @PathVariable(“roomId”) long roomId: id of the room | ResponseEntity<?> <br/> <ul><li>success: 200, ArtworkDto </li> <li> failure: 400 </li></ul> |
 
 ## AuthenticationController
+| Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
+| :-----------:|---------| ----------| -----------------| -----| ------ |
+
 ## RegistrationRestController
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
 | :-----------:|---------| ----------| -----------------| -----| ------ |
