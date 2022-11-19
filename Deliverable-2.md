@@ -27,6 +27,7 @@
 | Kieyan Mamiche Afara |  |             |
 |      Kevin Luo       |  |             |
 
+
 # Meeting Minutes
 # Key Design Decisions
 
