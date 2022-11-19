@@ -29,7 +29,7 @@ Refer to [Setup.md](https://github.com/McGill-ECSE321-Fall2022/project-group-17/
 | :------------------: | -------------------------------------------------------- | :------------: |
 |       Siger Ma       | Responsible for pull requests, Room, parts of Artwork, parts of Employee. Wrote service classes, controller classes, unit tests and integration tests. |      40       |
 |     Victor Zhao      | Responsible for Museum, Employee and Scheduling. Wrote service classes, controller classes, unit tests and integration tests. Documented. |      50       |
-|     Zahra Landou     | Responsible for parts Artwork and Ticket. Wrote service classes, controller classes, unit tests and integration tests. |      28       |
+|     Zahra Landou     | Responsible for parts Artwork and Ticket. Wrote service classes, controller classes, unit tests and integration tests. |      45       |
 |      Eric Joung      | Responsible for Loan. Wrote service classes, controller classes, units tests and integration tests. |     34        |
 | Kieyan Mamiche Afara | Responsible for parts of Artwork and Room. Wrote service classes, controller classes, unit tests and integration tests. Documented. |      34       |
 |      Kevin Luo       | Responsible for Authentication and Registration. Wrote service classes, controller classes, unit tests and integration tests. Documented. |     41      |
@@ -45,7 +45,7 @@ Refer to [Setup.md](https://github.com/McGill-ECSE321-Fall2022/project-group-17/
 **Purpose of Meeting**: The main purpose of this meeting is to first figure out what to do, then define and assign tasks for all members for Deliverable 2.  
 
 #### Discussion Items
-Better understand what needs to be done this deliverable.  
+Better understand what needs to be done for this deliverable.  
 To do so, we read past year’s tutorials notes (this year’s notes are not yet available) to better understand what must be implemented on a high-level for this Deliverable.
 
 Define tasks and assign them.  
