@@ -91,5 +91,6 @@
 
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
 | :-------------:|:-----------:| :------------:| :-------------------:| :-------:| -------- |
-| GET | `/tickets/{visitor}` <br/> `/tickets/{visitor}/` | getTicketsByVisitor | get all tickets possessed by visitor | @PathVariable("visitor") long visitorId : id of visitor | ResponseEntity<?> <br/> <ul><li>success: 200, List<TicketDto> </li> <li> failure: 400</li> </ul> |
-| POST | `/tickets/purchase` <br/> `/tickets/purchase/` | createTickets | create a list of tickets | @RequestBody TicketDto ticketDto,@RequestParam(name = "number") int numberOfTickets | ResponseEntity<?> <br/> <ul><li>success: 201, List<TicketDto> </li> <li> failure: 400 </li></ul> |
+| GET | `/tickets/{visitor}` <br/> `/tickets/{visitor}/` | getTicketsByVisitor | get all tickets possessed by visitor | @PathVariable("visitor") long visitorId : id of visitor | ResponseEntity<?> <br/> <ul><li>success: 200, List&lt;TicketDto&gt; </li> <li> failure: 400</li> </ul> |
+| POST | `/tickets/purchase` <br/> `/tickets/purchase/` | createTickets | create a list of tickets | @RequestBody TicketDto ticketDto,
+@RequestParam(name = "number") int numberOfTickets | ResponseEntity<?> <br/> <ul><li>success: 201, List&lt;TicketDto&gt; </li> <li> failure: 400 </li></ul> |
