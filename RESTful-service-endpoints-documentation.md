@@ -44,6 +44,7 @@
 | PUT | `/room/{roomId}` <br/> `/room/{roomId}/` | editRoom | update a room | @PathVariable("roomId") Long roomId: id of the room <br/> @RequestParam(name = "roomName", required = false) String roomName: new name of the room <br/> @RequestParam(name = "roomType", required = false) RoomType roomType: type of the room <br/> @RequestParam(name = "museumId", required = false) Long museumId: id of museum of the room | ResponseEntity<?> <br/> <ul><li>success: 200, RoomDto </li> <li> failure: 400 </li></ul> |
 | DELETE | `/room/{roomId}` <br/> `/room/{roomId}/` | deleteRoom | delete a room | @PathVariable("roomId") Long roomId: id of the room | ResponseEntity<?> <br/> <ul><li>success: 200, RoomDto </li> <li> failure: 400 </li></ul> |
 | GET | `/room/maxArtworks/{roomId}` <br/> `/room/maxArtworks/{roomId}/` | getMaxArtworks | get maximum number of artworks of a room | @PathVariable("roomId") Long roomId: id of the room | ResponseEntity<?> <br/> <ul><li>success: 200, integer </li> <li> failure: 400 </li></ul> | 
+| GET | `/getRoomCapacity/{roomId}` <br/> `/getRoomCapacity/{roomId}/` | getRoomCapacity | get current capacity of room (how many more artworks can be placed in room) | @PathVariable("roomId") Long roomId: id of the room | ResponseEntity<?> <br/> <ul><li>success: 200, integer </li> <li> failure: 400 </li></ul> | 
 
 ## ArtworkRestController
 
