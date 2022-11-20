@@ -39,3 +39,7 @@ _Figure 4. Successful testing of the Integration Layer_
 ## Other means of quality assurance
 
 On top of all the tests we've programmed, we also performed code reviews as a team to verify that coding conventions are met, i.e. classes and methods are well documented with javadoc. Substantial methods are commented and code indentation is consistent (2 spaces).
+
+## Outcome
+
+Our tests cover 97% of the classes, 95% of the methods, and 92% of the lines, which exceeds our target of 75% of line coverage and test coverage.
