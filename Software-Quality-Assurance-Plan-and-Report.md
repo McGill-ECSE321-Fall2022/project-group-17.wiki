@@ -16,6 +16,7 @@ We used Mockito to mock objects to test the service layer instead of storing the
 
 #### Test coverage achieved for integration tests
 ![image](https://user-images.githubusercontent.com/91026604/202880247-61f4129f-b4d1-4ea8-a9c4-77cce8f6036b.png)
+
 Figure 1. Successful testing of Service Layer
 
 ### Integration Test
@@ -25,6 +26,7 @@ To test the integration layer, we created methods to test each endpoint's succes
 #### Test coverage achieved for integration tests
 
 ![image](https://user-images.githubusercontent.com/91026604/202880259-dda10587-a9a8-41b4-9c34-4611238b607f.png)
+
 Figure 2. Successful testing of Integration Layer
 
 ## Other means of quality assurance
