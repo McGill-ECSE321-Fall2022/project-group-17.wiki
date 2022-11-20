@@ -2,7 +2,7 @@
 
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
 | :-------------:|:-----------:| :------------:| :-------------------:| :-------:| -------- |
-| GET | `api/employee` <br/> `api/employee/` | getAllEmployees | get all employee | HttpServletRequest request | ResponseEntity<?> <br/> <ul><li>success: 200, List&lt;EmployeeDto&gt; </li> <li> failure: 400</li> </ul> |
+| GET | `/api/employee` <br/> `/api/employee/` | getAllEmployees | get all employee | HttpServletRequest request | ResponseEntity<?> <br/> <ul><li>success: 200, List&lt;EmployeeDto&gt; </li> <li> failure: 400</li> </ul> |
 | DELETE | `/api/{employeeId}` <br/> `/api/{employeeId}/` | deleteEmployee | delete an employee by ID | @PathVariable("employeeId") long employeeId: id of employee | ResponseEntity<?> <br/> <ul><li>success: 200, "Employee deleted" </li> <li> failure: 400 </li></ul> |
 
 ## MuseumRestController
