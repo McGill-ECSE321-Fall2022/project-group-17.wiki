@@ -31,7 +31,7 @@ Refer to [Setup.md](https://github.com/McGill-ECSE321-Fall2022/project-group-17/
 |     Victor Zhao      | Responsible for Museum, Employee and Scheduling. Wrote service classes, controller classes, unit tests and integration tests. Documented. |      50       |
 |     Zahra Landou     | Responsible for parts Artwork and Ticket. Wrote service classes, controller classes, unit tests and integration tests. |      47       |
 |      Eric Joung      | Responsible for Loan. Wrote service classes, controller classes, units tests and integration tests. |     34        |
-| Kieyan Mamiche Afara | Responsible for parts of Artwork and Room. Wrote service classes, controller classes, unit tests and integration tests. Documented. |      34       |
+| Kieyan Mamiche Afara | Responsible for parts of Artwork and Room. Wrote service classes, controller classes, unit tests and integration tests. Documented. |      36       |
 |      Kevin Luo       | Responsible for Authentication and Registration. Wrote service classes, controller classes, unit tests and integration tests. Documented. |     41      |
 
 
