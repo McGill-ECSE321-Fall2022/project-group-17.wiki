@@ -12,7 +12,7 @@ We wrote a series of methods in the CRUD repositories to test the persistence la
 
 ### Service Layer
 
-We used Mockito to mock objects to test the service layer instead of storing them in our database. At the beginning of the service tests, we created the mock objects needed to test our Service classes. Following that, we tested each of the service methods written all the successes and failures for each method. For the success cases, after invoking the methods being tested, we verify that the method's output corresponds to our expected outputs. As for the failure cases, we test if the failure message is correct.
+We used Mockito to mock objects to test the service layer instead of storing them in our database. At the beginning of the service tests, we created the mock objects needed to test our Service classes. Following that, we tested each of the service methods written all the successes and failures for each method. For the success cases, after invoking the methods being tested, we verify that the method's output corresponds to our expected outputs. As for the failure cases, we test the message thrown is the correct error message.
 
 #### Test coverage achieved for integration tests
 
