@@ -5,7 +5,8 @@
 * [Effort Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-2#effort-table)
 * [Meeting Minutes](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-2#meeting-minutes)
 * [Key Design Decisions](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-2#key-design-decisions)
-
+* [RESTful service endpoints documentation](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/RESTful-service-endpoints-documentation)
+* [Software Quality Assurance Plan and Report](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Software-Quality-Assurance-Plan-and-Report)
 
 ---
 # To Run the Application
@@ -67,7 +68,13 @@ We decided to make the startDate and endDate of the TimePeriodDto class into Str
 
 We decided we would attempt to write a testing suite for integration tests using the TestRestTemplate since it is more complete than just using Postman or curl.
 
+# RESTful service endpoints documentation
 
+See report [here](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/RESTful-service-endpoints-documentation).
+
+# Software Quality Assurance Plan and Report
+
+See report [here](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Software-Quality-Assurance-Plan-and-Report).
 
 
 
