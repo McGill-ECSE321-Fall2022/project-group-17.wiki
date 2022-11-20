@@ -5,7 +5,7 @@ To do so, we used Mockito to perform white-box unit testing on all our business 
 
 ![image](https://user-images.githubusercontent.com/91026604/202880629-5a52b5cf-7417-4154-810d-f02977528621.png)
 
-_Figure 1. Summary Overall Test Coverage Result_
+_Figure 1. Summary Overall Test Coverage Results_
 
 ![image](https://user-images.githubusercontent.com/91026604/202880434-fae7ee99-85e6-4d75-bfce-6fd50401493f.png)
 
