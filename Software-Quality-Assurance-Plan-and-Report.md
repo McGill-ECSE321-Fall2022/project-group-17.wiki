@@ -3,7 +3,9 @@
 Our team aims to achieve 75% in method coverage and line coverage.
 To do so, we used Mockito to perform white-box unit testing on all our business methods. Then, using IntelliJ, we ran our tests with coverage to determine whether we've achieved our objectives.
 
-![image](https://user-images.githubusercontent.com/91026604/202880323-e7fa5f3f-2e2d-40c2-929a-ff09ba38ac8e.png)
+![image](https://user-images.githubusercontent.com/91026604/202880434-fae7ee99-85e6-4d75-bfce-6fd50401493f.png)
+
+_Figure 1. Overall Test Coverage Results_
 
 
 ### Persistence layer
@@ -15,9 +17,10 @@ We wrote a series of methods in the CRUD repositories to test the persistence la
 We used Mockito to mock objects to test the service layer instead of storing them in our database. At the beginning of the service tests, we created the mock objects needed to test our Service classes. Following that, we tested each of the service methods written all the successes and failures for each method. For the success cases, after invoking the methods being tested, we verify that the method's output corresponds to our expected outputs. As for the failure cases, we test the message thrown is the correct error message.
 
 #### Test coverage achieved for integration tests
-![image](https://user-images.githubusercontent.com/91026604/202880247-61f4129f-b4d1-4ea8-a9c4-77cce8f6036b.png)
 
-_Figure 1. Successful testing of the Service Layer_
+![image](https://user-images.githubusercontent.com/91026604/202880474-6cff8e65-bd71-4228-98fa-fd1e2374be74.png)
+
+_Figure 2. Successful testing of the Service Layer_
 
 ### Integration Test
 
@@ -25,9 +28,9 @@ To test the integration layer, we created methods to test each endpoint's succes
 
 #### Test coverage achieved for integration tests
 
-![image](https://user-images.githubusercontent.com/91026604/202880259-dda10587-a9a8-41b4-9c34-4611238b607f.png)
+![image](https://user-images.githubusercontent.com/91026604/202880490-aa0e30d6-1079-4bfe-b636-37fb129cf1af.png)
 
-_Figure 2. Successful testing of the Integration Layer_
+_Figure 3. Successful testing of the Integration Layer_
 
 ## Other means of quality assurance
 
