@@ -26,4 +26,4 @@ TBD
 
 ## Other means of quality assurance
 
-On top of all the tests we've programmed, we also performed code reviews 
+On top of all the tests we've programmed, we also performed code reviews as a team to verify that coding conventions are met.
