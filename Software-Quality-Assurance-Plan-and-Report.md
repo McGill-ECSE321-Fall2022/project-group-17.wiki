@@ -3,9 +3,13 @@
 Our team aims to achieve 75% in method coverage and line coverage.
 To do so, we used Mockito to perform white-box unit testing on all our business methods. Then, using IntelliJ, we ran our tests with coverage to determine whether we've achieved our objectives.
 
+![image](https://user-images.githubusercontent.com/91026604/202880629-5a52b5cf-7417-4154-810d-f02977528621.png)
+
+_Figure 1. Summary Overall Test Coverage Result_
+
 ![image](https://user-images.githubusercontent.com/91026604/202880434-fae7ee99-85e6-4d75-bfce-6fd50401493f.png)
 
-_Figure 1. Overall Test Coverage Results_
+_Figure 2. Detailed Test Coverage Results_
 
 
 ### Persistence layer
@@ -20,7 +24,7 @@ We used Mockito to mock objects to test the service layer instead of storing the
 
 ![image](https://user-images.githubusercontent.com/91026604/202880474-6cff8e65-bd71-4228-98fa-fd1e2374be74.png)
 
-_Figure 2. Successful testing of the Service Layer_
+_Figure 3. Successful testing of the Service Layer_
 
 ### Integration Test
 
@@ -30,7 +34,7 @@ To test the integration layer, we created methods to test each endpoint's succes
 
 ![image](https://user-images.githubusercontent.com/91026604/202880490-aa0e30d6-1079-4bfe-b636-37fb129cf1af.png)
 
-_Figure 3. Successful testing of the Integration Layer_
+_Figure 4. Successful testing of the Integration Layer_
 
 ## Other means of quality assurance
 
