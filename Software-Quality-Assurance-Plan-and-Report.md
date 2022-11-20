@@ -7,14 +7,12 @@ To do so, we used Mockito to perform white-box unit testing on all our business 
 
 We wrote a series of methods in the CRUD repositories to test the persistence layer. We then tested all the methods created to check if they adequately stored items in the database. To do so, we created instances of the items we wanted to store in the database. Following that, we verify if the values stored in the database correspond to those we assigned in the created instance. 
 
-#### Test coverage achieved for integration tests
-
-
 ### Service Layer
 
 We used Mockito to mock objects to test the service layer instead of storing them in our database. At the beginning of the service tests, we created the mock objects needed to test our Service classes. Following that, we tested each of the service methods written all the successes and failures for each method. For the success cases, after invoking the methods being tested, we verify that the method's output corresponds to our expected outputs. As for the failure cases, we test the message thrown is the correct error message.
 
 #### Test coverage achieved for integration tests
+![image](https://user-images.githubusercontent.com/91026604/202880247-61f4129f-b4d1-4ea8-a9c4-77cce8f6036b.png)
 
 ### Integration Test
 
@@ -22,7 +20,7 @@ To test the integration layer, we created methods to test each endpoint's succes
 
 #### Test coverage achieved for integration tests
 
-TBD
+![image](https://user-images.githubusercontent.com/91026604/202880259-dda10587-a9a8-41b4-9c34-4611238b607f.png)
 
 ## Other means of quality assurance
 
