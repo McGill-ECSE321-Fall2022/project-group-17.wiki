@@ -8,7 +8,7 @@
 ## MuseumRestController
 
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
-| :-----------:|---------| ----------| -----------------| -----| ------ |
+| :-----------:|:---------:| ----------| -----------------| -----| ------ |
 | GET | `/api/museum/{id}` <br/> `/api/museum/{id}/` | getMuseum | get a museum by ID | @PathVariable("id") long id: id of museum | ResponseEntity<?>  <br/> <ul><li>success: 200, MuseumDto</li> <li> failure: 404 </li></ul> |
 | POST | `/api/museum/app` <br/> `/api/museum/app/` | createMuseum | create a museum | @PathVariable("id") long id : id of museum <br/> @RequestParam(name = "name") String name : name of museum  <br/> @RequestParam(name = "visitFee") double visitFee: visitfee of the museum | ResponseEntity<?>  <br/> <ul><li>success: 200, MuseumDto</li> <li> failure: 400</li> </ul> |
 | POST | `/api/museum/app/edit/{id}` <br/> `/api/museum//app/edit/{id}/`| editMuseum | edit a museum's name or visitfee | @PathVariable("id") long id: id of museum <br/> @RequestParam(name = "name") String name: name of museum <br/> @RequestParam(name = "visitFee") double visitFee: visitfee of the museum | ResponseEntity<?>  <br/> <ul><li>success: 200, MuseumDto</li> <li> failure: 400 </li></ul> |
@@ -18,7 +18,7 @@
 ## SchedulingRestController
 
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
-| :-----------:|---------| ----------| -----------------| -----| ------ |
+| :-----------:|:---------:| ----------| -----------------| -----| ------ |
 | GET | `/api/employee/schedule/{id}` <br/> `/api/employee/schedule/{id}/`| getScheduleByEmployee | get an employee's schedule by employee ID | @PathVariable("id") long id: id of the employee | ResponseEntity<?> <br/> <ul><li>success: 200, ScheduleDto </li> <li> failure: 404</li> </ul> |
 | GET | `/api/employee/shifts/{id}` <br/> `/api/employee/shifts/{id}/`| getAllShiftsByEmployee | get all employee's shifts by employee ID | @PathVariable("id") long id: id of the employee | ResponseEntity<?> <br/> <ul><li>success: 200, List&lt;TimePeriodDto&gt; </li> <li> failure: 404</li> </ul> |
 | GET | `/api/museum/schedule/{id}` <br/> `/api/museum/schedule/{id}/` | getScheduleByMuseum | get a museum's schedule by museum ID | @PathVariable("id") long id: id of the museum | ResponseEntity<?> <br/> <ul><li>success: 200, ScheduleDto </li> <li> failure: 404 </li></ul> |
@@ -35,7 +35,7 @@
 ## RoomRestController
 
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
-| :-----------:|---------| ----------| -----------------| -----| ------ |
+| :-----------:|:---------:| ----------| -----------------| -----| ------ |
 | POST | `/api/room` <br/> `/api/room/` | createRoom | create a room | @RequestParam(name = "roomName") String roomName: name of the room <br/> @RequestParam(name = "roomType") RoomType roomType: type of the room<br/>@RequestParam(name = "museumId") Long museumId: id of the museum of the room | ResponseEntity<?> <br/> <ul><li>success: 200, RoomDto </li> <li> failure: 400 </li></ul> |
 | GET | `/api/rooms` <br/> `/api/rooms/` | getAllRooms | get all rooms | NA | ResponseEntity<?> <br/> <ul><li>success: 200, List&lt;RoomDto&gt; </li> <li> failure: 400 </li></ul> |
 | GET | `/api/room/{roomId}` <br/> `/api/room/{roomId}/` | getRoomById | get room by room id |  @PathVariable Long roomId: id of the room | ResponseEntity<?> <br/> <ul><li>success: 200, RoomDto </li> <li> failure: 400 </li></ul> |
@@ -48,7 +48,7 @@
 ## ArtworkRestController
 
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
-| :-----------:|---------| ----------| -----------------| -----| ------ |
+| :-----------:|:---------:| ----------| -----------------| -----| ------ |
 | POST | `/api/artwork` <br/> `/api/artwork/` | createArtwork | create an artwork | @RequestParam(name = "name") String name: name of the artwork<br/>@RequestParam(name = "artist") String artist: artist of the artwork<br/>@RequestParam(name = "isAvailableForLoan") Boolean isAvailableForLoan: availability of the artwork for loans<br/>@RequestParam(name = "loanFee", required = false) Double loanFee: loan fee of the artwork<br/>@RequestParam(name = "image") String image: image of the artwork<br/>@RequestParam(name = "isOnLoan") Boolean isOnLoan: loan status of the artwork<br/>@RequestParam(name = "roomId", required = false) Long roomId: id of the room of the artwork | ResponseEntity<?> <br/> <ul><li>success: 200, ArtworkDto </li> <li> failure: 400 </li></ul> | 
 | GET | `/api/artwork/{artworkId}` <br/> `/api/artwork/{artworkId}/` | getArtworkById | get an artwork by its id | @PathVariable("artworkId") long artworkId: id of the artwork | ResponseEntity<?> <br/> <ul><li>success: 200, ArtworkDto </li> <li> failure: 400 </li></ul> | 
 | GET | `/api/artworks` <br/> `/api/artworks/` | getAllArtworks | get all artworks | NA | ResponseEntity<?> <br/> <ul><li>success: 200, List&lt;ArtworkDto&gt; </li> <li> failure: 400 </li></ul> |
@@ -63,13 +63,13 @@
 
 ## AuthenticationController
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
-| :-----------:|---------| ----------| -----------------| -----| ------ |
+| :-----------:|:---------:| ----------| -----------------| -----| ------ |
 | POST | `/api/auth/login` | login | method to login a user | HttpServletRequest request: a wrapper to help with http requests <br/> @RequestBody MuseumUserDto museumUser : A MuseumUserDto object to login the user | ResponseEntity<?> <br/> <ul><li>success: 200, String </li> <li> failure: 400 </li></ul> | 
 | POST | `/api/auth/logout` | logout | method to logout a user | HttpServletRequest request: a wrapper to help with http requests | ResponseEntity<?> <br/> <ul><li>success: 200, String </li> <li> failure: 400 </li></ul> | 
 
 ## RegistrationRestController
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
-| :-----------:|---------| ----------| -----------------| -----| ------ |
+| :-----------:|:---------:| ----------| -----------------| -----| ------ |
 | GET | `/api/profile/employee/{id}` <br/> `/api/profile/employee/{id}/` | getEmployee | get an employee by ID | @PathVariable("id") long id: id of employee | ResponseEntity<?> <br/> <ul><li>success: 200, EmployeeDto</li> <li> failure: 404</li> </ul> |
 | POST | `/visitor/register` <br/> `/visitor/register/` | registerVisitor | register a new visitor by creating a new visitor account | HttpServletRequest request: a wrapper to help with http requests <br/> @RequestBody VisitorDto visitor: a VisitorDto object which contains the information needed to create a new visitor account | ResponseEntity<?> <br/> <ul><li>success: 200, VisitorDto </li> <li> failure: 400 </li></ul> | 
 | GET | `/api/profile/visitor/{id}` | viewVisitorInformation | view the information of a particular visitor | HttpServletRequest request: a wrapper to help with http requests <br/> @PathVariable(“id”) Long id: id of the visitor | ResponseEntity<?> <br/> <ul><li>success: 200, VisitorDto </li> <li> failure: 400 </li></ul> | 
@@ -80,7 +80,7 @@
 
 ## LoanRestController
 | Request type | Endpoints | Method name | Method description | Inputs | Outputs  |
-| :-----------:|---------| ----------| -----------------| -----| ------ |
+| :-----------:|:---------:| ----------| -----------------| -----| ------ |
 | GET | `/api/loan/{loanId}` <br/> `/api/loan/{loanId}/` | getLoanById | get a loan by ID | @PathVariable("loanId") long id: id of loan | ResponseEntity<?> <br/> <ul><li>success: 200, LoanDto</li> <li> failure: 404</li> </ul> |
 | GET | `/api/loans` <br/> `/loans/` | getLoans | get all loans |  | ResponseEntity<?> <br/> <ul><li>success: 302, List&lt;LoanDto&gt;</li> <li> failure: 400</li> </ul> |
 | PUT | `/api/putLoan` <br/> `/api/putLoan/` | putLoan | method to update loan | @RequestBody LoanDto loanDto | ResponseEntity<?> <br/> <ul><li>success: 200, LoanDto </li> <li> failure: 400 </li></ul> |
