@@ -26,4 +26,4 @@ TBD
 
 ## Other means of quality assurance
 
-TBD
+On top of all the tests we've programmed, we also performed code reviews 
