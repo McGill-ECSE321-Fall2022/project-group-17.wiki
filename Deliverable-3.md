@@ -20,7 +20,7 @@
 
 |         Name         | Contributions                                                                               | Effort (hours) |
 | :------------------: | ------------------------------------------------------------------------------------------- | :------------: |
-|       Siger Ma       | Responsible for designing UI pages organization. Creating issues and managing Kanban board. |        3       |
+|       Siger Ma       | Designed UI pages organization. Creating issues and managing Kanban board. |        3       |
 |     Victor Zhao      |                                                                                             |                |
 |     Zahra Landou     |                                                                                             |                |
 |      Eric Joung      |                                                                                             |                |
