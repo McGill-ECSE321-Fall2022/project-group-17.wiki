@@ -21,7 +21,7 @@
 |         Name         | Contributions                                                                               | Effort (hours) |
 | :------------------: | ------------------------------------------------------------------------------------------- | :------------: |
 |       Siger Ma       | Designed UI pages organization. Creating issues and managing Kanban board. |        3       |
-|     Victor Zhao      |                                                                                             |                |
+|     Victor Zhao      | Learn React and JS, responsible for viewing all employees and viewing the employee's schedule                                                                                            |        6        |
 |     Zahra Landou     |                                                                                             |                |
 |      Eric Joung      |                                                                                             |                |
 | Kieyan Mamiche Afara |                                                                                             |                |
