@@ -25,5 +25,5 @@
 |     Zahra Landou     |                                                                                             |                |
 |      Eric Joung      |                                                                                             |                |
 | Kieyan Mamiche Afara |                                                                                             |                |
-|      Kevin Luo       | Frontend setup. Account authorization management. Responsible for login                     |                |
+|      Kevin Luo       | Frontend setup. Account authorization management and restricting RESTful endpoints. Responsible for login, editing Profile (manager, visitor, employee), sign up page for visitors, creating employee accounts from manager account, navigation bar. Helping in debugging.                      |                
 
