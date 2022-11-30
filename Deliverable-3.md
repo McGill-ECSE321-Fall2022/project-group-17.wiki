@@ -30,4 +30,31 @@
 
 # Meeting Minutes
 
+### Minutes 1
+**Date** : November 28, 2022  
+**Time** : 1800 - 2130  
+**Location** : Trottier, in person  
+**Attendees** : Eric Joung, Zahra Landou, Kieyan Mamiche Afara, Victor Zhao, Siger Ma, Kevin Luo  
+**Purpose of Meeting**: The main purpose of this meeting get everyone up to date on the tools we'll be using and how to use them, then assign tasks for all members for Deliverable 3.  
+
+#### Discussion Items
+Show people who aren't familiar with React how to get started, walk through code that's already been written by more experienced members and point out important concepts and tools used. Since we are not using Vue.js, the tutorial notes and the TAs are less helpful, so we have to read through documentation and watch tutorials to get familiar with React. Luckily we have members on our team who have experience with React already. 
+
+Define tasks and assign them.  
+Siger went through the project description, our requirements and our use-case diagrams to determine what the features we need to implement are. He then created issues or updated them on the Kanban board. After defining the tasks, each member picked what tasked they wanted to work on.
+
+Talked about the presentation, who will speak, what we'll demo and how we'll dress.
+Victor Siger and Eric will speak. The demo will be ready for November 30, just have to merge a few prs. Dress business casual.
+
+#### To-do
+* For those who aren't familiar with React, read through React documentation. A good one is the [official react website](https://reactjs.org/). Also, can use MDN as a helpful guide for javascript.
+* Continue working on issues
+* Merge necessary prs for demo
+
+
+
+
+
+
+
 # Design Decisions
