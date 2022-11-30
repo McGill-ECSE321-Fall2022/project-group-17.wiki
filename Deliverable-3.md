@@ -21,7 +21,7 @@
 |         Name         | Contributions                                                                               | Effort (hours) |
 | :------------------: | ------------------------------------------------------------------------------------------- | :------------: |
 |       Siger Ma       | Designed UI pages organization. Creating issues and managing Kanban board. Responsible for the UI of the visitors' artwork browsing, the UI for visitors' viewing and buying tickets, the backend improvements for artwork, room and ticket RESTful APIs. |        10       |
-|     Victor Zhao      | Learn React and JS, responsible for viewing all employees and viewing the employee's schedule                                                                                            |        17        |
+|     Victor Zhao      | Learn React and JS, responsible for viewing all employees and viewing the employee's schedule, documented                                                                                            |        18        |
 |     Zahra Landou     |                                                                                             |                |
 |      Eric Joung      |                                                                                             |                |
 | Kieyan Mamiche Afara |                                                                                             |                |
