@@ -60,10 +60,11 @@ Victor Siger and Eric will speak. The demo will be ready for November 30, just h
 
 We decided that we would use Material UI's APIs for some of our features since we like the clean look and customizability they offer. We chose not to use a template because we wanted to get more hands on experience with just using HTML/CSS/javascript to format things the way we wanted. Most of us don't have much front-end experience so we figured that not using a premade template would be an excellent way to increase our skills.
 
-
-# Architecture Model
 ![Museum UI](https://user-images.githubusercontent.com/97474246/205728881-902e919d-3797-4d2e-85bf-b14aad34e0dc.png)
 
+# Architecture Model
+
+<img width="947" alt="Screenshot 2022-12-05 at 6 15 15 PM" src="https://user-images.githubusercontent.com/77687862/205763748-0f0c6822-cf9a-44e0-b4f0-0d2e241fdf6c.png">
 
 
 
