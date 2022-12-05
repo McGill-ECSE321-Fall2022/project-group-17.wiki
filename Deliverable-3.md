@@ -62,6 +62,9 @@ We decided that we would use Material UI's APIs for some of our features since w
 
 
 # Architecture Model
+![Museum UI](https://user-images.githubusercontent.com/97474246/205728881-902e919d-3797-4d2e-85bf-b14aad34e0dc.png)
+
+
 
 
 # Website Demo
