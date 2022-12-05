@@ -5,6 +5,7 @@
 * [Meeting minutes](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#meeting-minutes)
 * [Key Design Decisions](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#key-design-decisions)
 * [Architecture Model](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#architecture-model)
+* [Website Demo](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/website-demo)
 
 ---
 
@@ -61,3 +62,7 @@ We decided that we would use Material UI's APIs for some of our features since w
 
 
 # Architecture Model
+
+
+# Website Demo
+  [here](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/website-demo)
