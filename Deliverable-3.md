@@ -68,4 +68,4 @@ We decided that we would use Material UI's APIs for some of our features since w
 
 
 # Website Demo
-  [here](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/website-demo)
+ The website frontend GUI can be found [here](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/website-demo)
