@@ -28,7 +28,7 @@ Refer to [Setup.md](https://github.com/McGill-ECSE321-Fall2022/project-group-17/
 
 |         Name         | Contributions                                            | Effort (hours) |
 | :------------------: | -------------------------------------------------------- | :------------: |
-|       Siger Ma       | Responsible for pull requests, Room, parts of Artwork, parts of Employee. Wrote service classes, controller classes, unit tests and integration tests. |      49       |
+|       Siger Ma       | Responsible for pull requests, Room, parts of Artwork, parts of Employee. Wrote service classes, controller classes, unit tests and integration tests. Integration of software. |      49       |
 |     Victor Zhao      | Responsible for Museum, Employee and Scheduling. Wrote service classes, controller classes, unit tests and integration tests. Documented. |      55       |
 |     Zahra Landou     | Responsible for parts Artwork and Ticket. Wrote service classes, controller classes, unit tests and integration tests. |      47       |
 |      Eric Joung      | Responsible for Loan. Wrote service classes, controller classes, units tests and integration tests. |     34        |
