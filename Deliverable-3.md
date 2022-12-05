@@ -28,7 +28,7 @@
 |     Victor Zhao      | Learn React and JS, responsible for manager viewing all employees and viewing/editing the employee's schedule, employee viewing their own schedule, documented                                                                                            |        24        |
 |     Zahra Landou     |  Documented                                                                                           |    5            |
 |      Eric Joung      |                                                                                             |                |
-| Kieyan Mamiche Afara | Learn React and JS, did most of the UI for edit room, edit artwork loan info, edit artwork info and move artwork, documented                                                                                             |      24          |
+| Kieyan Mamiche Afara | Learn React and JS, did most of the UI for edit room, edit artwork loan info, edit artwork info and move artwork, documented                                                                                             |      23          |
 |      Kevin Luo       | Frontend setup. Account authorization management and restricting RESTful endpoints. Responsible for login, editing Profile (manager, visitor, employee), sign up page for visitors, creating employee accounts from manager account, navigation bar. Helping in debugging.                      |                
 
 
