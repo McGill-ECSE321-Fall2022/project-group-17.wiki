@@ -15,6 +15,8 @@
 
 ### Handle loan requests
 
+### Move artwork
+
 ## Manager view
 
 ### Hire an employee
