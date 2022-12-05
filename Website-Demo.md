@@ -9,6 +9,8 @@
 
 ### Purchase tickets
 
+### Loan artworks
+
 ## Employee view
 
 ### Handle loan requests
@@ -17,6 +19,6 @@
 
 ### Hire an employee
 
-### Fire an employee
+### Edit employee schedule
 
 
