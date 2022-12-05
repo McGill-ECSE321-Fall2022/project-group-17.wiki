@@ -4,6 +4,7 @@
 * [Effort Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#effort-table)
 * [Meeting minutes](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#meeting-minutes)
 * [Key Design Decisions](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#key-design-decisions)
+* [Architecture Model](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#architecture-model)
 
 ---
 
@@ -57,3 +58,6 @@ Victor Siger and Eric will speak. The demo will be ready for November 30, just h
 # Key Design Decisions
 
 We decided that we would use Material UI's APIs for some of our features since we like the clean look and customizability they offer. We chose not to use a template because we wanted to get more hands on experience with just using HTML/CSS/javascript to format things the way we wanted. Most of us don't have much front-end experience so we figured that not using a premade template would be an excellent way to increase our skills.
+
+
+# Architecture Model
