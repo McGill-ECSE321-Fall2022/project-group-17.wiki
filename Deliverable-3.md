@@ -2,6 +2,7 @@
 
 * [Role Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#role-table)
 * [Effort Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#effort-table)
+* [Meeting minutes](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#meeting-minutes)
 
 ---
 
