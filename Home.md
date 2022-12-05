@@ -74,3 +74,8 @@ This project aims to develop a website for a museum such that it offers better s
 * #### [Other means of quality assurance](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Software-Quality-Assurance-Plan-and-Report#other-means-of-quality-assurance)
 * #### [Outcome](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Software-Quality-Assurance-Plan-and-Report#outcome)
 ---
+## [Deliverable 3](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3)
+### [Role Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#role-table)
+### [Effort Table](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#effort-table)
+### [Requirements](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#requirements)
+### [Meeting Minutes](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#meeting-minutes)
