@@ -8,6 +8,9 @@
 ### View artworks
 ![RQ Visitor Artworks View](https://user-images.githubusercontent.com/97411303/205786504-f3757ced-2080-4408-a38e-7a099a77bc82.png)
 
+### View Tickets
+![RQ Visitor View Ticket](https://user-images.githubusercontent.com/97411303/205795900-81a7b688-4083-4c91-b4ea-c1b6ad8abdad.jpg)
+
 ### Purchase tickets
 ![RQ Visitor Ticket Purchase](https://user-images.githubusercontent.com/97411303/205786842-f723cd8f-b991-4e97-a594-0515e35e6fd4.jpg)
 
