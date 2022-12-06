@@ -1,12 +1,11 @@
 # Website Demo
 
 ### Logged out home page
-![Logged out home page](RQ Home Page.png)
 
 ## Visitor view
+![RQ Home Page](https://user-images.githubusercontent.com/97411303/205779927-00742ec7-48bb-44fe-93ae-f9d589ff4f2e.png)
 
 ### Visitor home page
-![](Dragster.jpg)
 
 ### View artworks
 
