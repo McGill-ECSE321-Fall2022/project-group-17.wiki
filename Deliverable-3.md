@@ -5,7 +5,7 @@
 * [Meeting minutes](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#meeting-minutes)
 * [Key Design Decisions](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#key-design-decisions)
 * [Architecture Model](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#architecture-model)
-* [Frontend Description] (https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#frontend-description)
+* [Frontend Description](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#frontend-description)
 * [Website Demo](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/website-demo)
 
 ---
