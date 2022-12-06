@@ -78,27 +78,27 @@ We decided that we would use Material UI's APIs for some of our features since w
 
 ### Home Page
 
-#### The home page for not logged-in users is the same as the visitor's home page. They are able to view the artworks of different rooms and vie the museum's information, such as its name, the visit fee and the museum's opening hours. However, from here attempting to buy a ticket or loan an artwork leads the user to the log in page.
+The home page for not logged-in users is the same as the visitor's home page. They are able to view the artworks of different rooms and vie the museum's information, such as its name, the visit fee and the museum's opening hours. However, from here attempting to buy a ticket or loan an artwork leads the user to the log in page.
 
 ## Visitor Pages
 
 ### Home Page
 
-#### The home page for visitor's gives quick access to the different rooms of the museum through a carousel of room cards, allowing the users to get a sneak peak of the room's general ambiance through the card's pictures. Under that, the visitor can quickly access their tickets, buy new tickets, loan requests they've made and the museum info page with buttons.
+The home page for visitor's gives quick access to the different rooms of the museum through a carousel of room cards, allowing the users to get a sneak peak of the room's general ambiance through the card's pictures. Under that, the visitor can quickly access their tickets, buy new tickets, loan requests they've made and the museum info page with buttons.
 
 ### View Loans
 
-#### The loan page display's the visitor's loan requests as well as their status. The visitors delete their loan requests only if the loan request isn't active, meaning it's a loan request that got accepted by an employee.
+The loan page display's the visitor's loan requests as well as their status. The visitors delete their loan requests only if the loan request isn't active, meaning it's a loan request that got accepted by an employee.
 
 ### View Tickets
 
-#### The ticket page display's the visitor's active tickets as well as expired ones. It also allows visitors to buy more tickets through the use of an intuitive button that opens a form to buy tickets. They can choose the number of tickets they wish to purchase and their date. The total price is also displayed.
+The ticket page display's the visitor's active tickets as well as expired ones. It also allows visitors to buy more tickets through the use of an intuitive button that opens a form to buy tickets. They can choose the number of tickets they wish to purchase and their date. The total price is also displayed in the form.
 
 ## Manager Page
 
 ### Manage Employees
 
-#### Through scrolling down on the Home page, you can see the manage employees button, and if you click it, you can manage your employees. On this page, you can add and employee, hire one you’ve added, fire one, or view their schedule. 
+By scrolling down the Home page, the manager sees the manage employees button, and if you click it, you can manage your employees. On this page, you can add and employee, hire one you’ve added, fire one, or view their schedule. 
 
 ## Employee Page
 
@@ -110,19 +110,19 @@ We decided that we would use Material UI's APIs for some of our features since w
 
 ### Manage Loans
 
-#### Through selecting Loan on the navigator bar at the top of the screen, you can view all the loan requests as well as accept them. You can also view all the artworks which are on loan, and take them off loan. This page is the key page in order for either the manager or an employee to manage everything to do with loans.
+Through selecting Loan on the navigator bar at the top of the screen, you can view all the loan requests as well as accept them. You can also view all the artworks which are on loan, and take them off loan. This page is the key page in order for either the manager or an employee to manage everything to do with loans.
 
 ### Manage Tickets
 
-#### Through selecting Ticket on the navigator bar at the top of the screen, you can view all the tickets of a visitor based on the visitor’s id. In this view, you can see all the tickets of the visitor as well as whether the ticket is valid, and how long the ticket is valid for.  You can also see the id of the ticket as well.
+Through selecting Ticket on the navigator bar at the top of the screen, you can view all the tickets of a visitor based on the visitor’s id. In this view, you can see all the tickets of the visitor as well as whether the ticket is valid, and how long the ticket is valid for.  You can also see the id of the ticket as well.
 
 ### Manage Rooms and Artworks
 
-#### Through selecting Room on the navigator bar at the top of the screen, you can view all the rooms by their name. Once you click on a specific room, you can view the room and all the artworks in it. You can edit the artworks information as well as move the artwork. You can also create a new room or edit the current room. 
+Through selecting Room on the navigator bar at the top of the screen, you can view all the rooms by their name. Once you click on a specific room, you can view the room and all the artworks in it. You can edit the artworks information as well as move the artwork. You can also create a new room or edit the current room. 
 
 ### Manage Museum Info
 
-#### Through scrolling down on the Home page, you can see the museum info button, and if you click it, you can view the museum info. Here you can view the name of the museum, the visiting hours and the opening hours.
+Through scrolling down on the Home page, you can see the museum info button, and if you click it, you can view the museum info. Here you can view the name of the museum, the visiting hours and the opening hours.
 
 
 
