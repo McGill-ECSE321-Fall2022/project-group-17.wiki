@@ -69,6 +69,18 @@ We decided that we would use Material UI's APIs for some of our features since w
 
 # Frontend Description
 
+## Not Logged-In User
+
+### Home Page
+
+#### The home page for not logged-in users is the same as the visitor's home page. They will be able to see the artworks of different rooms and the museum info page. However, every other page will lead to a log in page. 
+
+## Visitor Pages
+
+### Home Page
+
+#### The home page 
+
 ## Manager Page
 
 ### Manage Employees
