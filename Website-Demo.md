@@ -44,6 +44,8 @@
 ### Delete Room
 ![RQ Employee Delete Room](https://user-images.githubusercontent.com/97411303/205798245-45ca49c3-dbee-442a-a4d4-2cc01361f98a.jpg)
 
+### Create Artwork
+![RQ Employee New Artwork](https://user-images.githubusercontent.com/97411303/205798712-0694d586-69ef-4dd6-b99f-3c88c63c7593.jpg)
 
 ## Manager view
 
