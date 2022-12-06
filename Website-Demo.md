@@ -41,6 +41,12 @@
 ### Handle loan requests
 ![RQ Employee Loan Requests](https://user-images.githubusercontent.com/97411303/205788015-1a4e6740-d2ff-4060-8bc4-174c14a0d7d4.png)
 
+### Edit loan info
+![RQ Employee Edit Loan](https://user-images.githubusercontent.com/97411303/205807204-64a7b1e2-4b5a-41dd-a99a-1d7c8d8f99d7.jpg)
+
+### Edit artwork info
+![RQ Employee Edit Artwork](https://user-images.githubusercontent.com/97411303/205807263-e9abfa7a-254f-4ff4-a822-3b56334a6c61.jpg)
+
 ### Move artwork
 ![RQ Employee Move Artwork](https://user-images.githubusercontent.com/97411303/205788234-5194f08a-27a5-446b-ad1f-14694ca028cc.jpg)
 
