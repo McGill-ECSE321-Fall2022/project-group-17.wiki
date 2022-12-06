@@ -91,7 +91,7 @@
 ### Edit museum schedule 
 ![RQ Manager Edit Museum Info](https://user-images.githubusercontent.com/97411303/205796762-4665caab-68e7-41d8-80eb-dfaa398ececa.jpg)
 
-### View museum Info
+### Museum info and edit 
 ![RQ Manager Add Museum](https://user-images.githubusercontent.com/97411303/205796939-abb74c4d-8b39-41b8-b67a-3cde6b3824b2.jpg)
 
 ## Common View
