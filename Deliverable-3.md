@@ -94,17 +94,24 @@ The loan page display's the visitor's loan requests as well as their status. The
 
 The ticket page display's the visitor's active tickets as well as expired ones. It also allows visitors to buy more tickets through the use of an intuitive button that opens a form to buy tickets. They can choose the number of tickets they wish to purchase and their date. The total price is also displayed in the form.
 
-## Manager Page
-
-### Manage Employees
-
-By scrolling down the Home page, the manager sees the manage employees button, and if you click it, you can manage your employees. On this page, you can add and employee, hire one you’ve added, fire one, or view their schedule. 
 
 ## Employee Page
 
 ### View Schedule 
 
-#### Through scrolling down on the Home page, you can see the View Your Schedule button, and if you click it, you can view your schedule. On this page you can see your shifts.
+Through scrolling down on the Home page, you can see the View Your Schedule button, and if you click it, you can view your schedule. On this page you can see your shifts.
+
+## Manager Home Page
+
+The manager can do anything an employee can, so we'll focus on describing the manager's perks.
+
+### Manage Employees
+
+By scrolling down the Manager Home page page, the manager sees the manage employees button. Once the manager clicks on it, they are brought to a page that lists all their current employees. Each employee's name, email address and schedule can be viewed. On this page, the manager can hire or fire an employee. Also, should the manager view a particular employee's schedule, they are brought to the employee's schedule page, where the manager is able to see and edit the employee's shifts by adding or removing as they please.
+
+### Edit Museum Info
+
+Through scrolling down the Manager Home page, the manager can see the museum info button, and if they click it, they can view and edit the museum info (name, visit fee). The manager is also able to view and edit the museum's schedule. 
 
 ## Common Staff Pages
 
@@ -120,9 +127,6 @@ Through selecting Ticket on the navigator bar at the top of the screen, you can 
 
 Through selecting Room on the navigator bar at the top of the screen, you can view all the rooms by their name. Once you click on a specific room, you can view the room and all the artworks in it. You can edit the artworks information as well as move the artwork. You can also create a new room or edit the current room. 
 
-### Manage Museum Info
-
-Through scrolling down on the Home page, you can see the museum info button, and if you click it, you can view the museum info. Here you can view the name of the museum, the visiting hours and the opening hours.
 
 
 
