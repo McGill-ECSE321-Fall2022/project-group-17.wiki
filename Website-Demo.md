@@ -32,6 +32,9 @@
 ### Move artwork
 ![RQ Employee Move Artwork](https://user-images.githubusercontent.com/97411303/205788234-5194f08a-27a5-446b-ad1f-14694ca028cc.jpg)
 
+### View Ticket
+![RQ Manager View Ticket](https://user-images.githubusercontent.com/97411303/205797164-34647f7e-ad91-405f-8f2b-82f650aca2c7.png)
+
 ## Manager view
 
 ### Manager home page
@@ -48,9 +51,6 @@
 
 ### Add museum
 ![RQ Manager Add Museum](https://user-images.githubusercontent.com/97411303/205796939-abb74c4d-8b39-41b8-b67a-3cde6b3824b2.jpg)
-
-### View Ticket
-![RQ Manager View Ticket](https://user-images.githubusercontent.com/97411303/205797164-34647f7e-ad91-405f-8f2b-82f650aca2c7.png)
 
 ## Common View
 
