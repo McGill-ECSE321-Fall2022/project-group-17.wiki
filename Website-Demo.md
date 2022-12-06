@@ -17,6 +17,14 @@
 ### Loan artworks
 ![RQ Visitor Loan](https://user-images.githubusercontent.com/97411303/205787026-a0052462-bbe7-4c73-a67f-720f3111cc40.png)
 
+### View artwork detail
+![RQ Visitor Artwork Detail](https://user-images.githubusercontent.com/97411303/205804821-f80e762d-be49-41ea-9e19-d578d6950a09.png)
+
+### Loan request modal
+![RQ Visitor Artwork Detail](https://user-images.githubusercontent.com/97411303/205804950-f6583fa0-4cd2-4a2f-a88b-41120f7fabcd.png)
+
+### View museum schedule
+
 ### View museum info
 ![RQ Visitor View Museum Info](https://user-images.githubusercontent.com/97411303/205797408-c540dfaf-8bcc-4780-9bd8-8c7f48ff4bd4.jpg)
 
