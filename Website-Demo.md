@@ -16,6 +16,9 @@
 
 ## Employee view
 
+### Employee home page
+![RQ Employee Home Page](https://user-images.githubusercontent.com/97411303/205789608-08f977db-98e4-4e87-a422-93a9dbdb0e44.png)
+
 ### Handle loan requests
 ![RQ Employee Loan Requests](https://user-images.githubusercontent.com/97411303/205788015-1a4e6740-d2ff-4060-8bc4-174c14a0d7d4.png)
 
@@ -24,8 +27,13 @@
 
 ## Manager view
 
+### Manager home page
+![RQ Manager Home Page](https://user-images.githubusercontent.com/97411303/205789369-696d9b83-f39f-4b28-b66a-bb86871701d6.png)
+
 ### Hire an employee
+![RQ Manager Hire Employee](https://user-images.githubusercontent.com/97411303/205788700-5ab6c533-7536-4702-8c0e-5297cc4ea6af.png)
 
 ### Edit employee schedule
+![RQ Manager Edit Schedule](https://user-images.githubusercontent.com/97411303/205789173-c7779fa9-8a15-42a7-95c2-aa03b9921519.png)
 
 
