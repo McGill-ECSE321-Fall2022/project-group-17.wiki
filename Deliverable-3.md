@@ -107,15 +107,15 @@ The user can view the museum's information, such as its name, the visit fee and 
 
 ### Manage Loans
 
-Through selecting Loan on the navigator bar at the top of the screen, you can view all the loan requests as well as accept them. You can also view all the artworks which are on loan, and take them off loan. This page is the key page in order for either the manager or an employee to manage everything to do with loans.
+By selecting Loan on the navigation bar at the top of the screen, the employee can view all the loan requests as well as accept them. The employee can also view all the artworks which are on loan, and take them off loan. This page is the key page in order for either the manager or an employee to manage everything to do with loans.
 
 ### Manage Tickets
 
-Through selecting Ticket on the navigator bar at the top of the screen, you can view all the tickets of a visitor based on the visitor’s id. In this view, you can see all the tickets of the visitor as well as whether the ticket is valid, and how long the ticket is valid for.  You can also see the id of the ticket as well.
+By selecting Ticket on the navigation bar at the top of the screen, the employee can view all the tickets of a visitor based on the visitor’s id. In this view, the employee can see all the tickets of the visitor as well as whether the ticket is valid, and how long the ticket is valid for.  The employee can also see the id of the ticket as well.
 
-### Manage Rooms and Artworks
+### Manage Rooms and Artwork
 
-Through selecting Room on the navigator bar at the top of the screen, you can view all the rooms by their name. Once you click on a specific room, you can view the room and all the artworks in it. You can edit the artworks information as well as move the artwork. You can also create a new room or edit the current room. 
+By selecting Room on the navigation bar at the top of the screen, the employee can view all the rooms by their name. Once the employee clicks on a specific room, they can view the room and all the artwork in it. The employee can edit the artwork's information as well as move the artwork to a different room. The employee can also create a new room or edit the current room. 
 
 
 ## Manager Home Page
