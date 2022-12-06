@@ -12,6 +12,9 @@
 ---
 # To Run the Application
 
+Refer to [Setup.md](https://github.com/McGill-ECSE321-Fall2022/project-group-17/blob/main/Setup.md)
+
+
 # Role Table
 
 |         Name         | Roles    |
