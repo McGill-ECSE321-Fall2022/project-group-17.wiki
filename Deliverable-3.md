@@ -78,21 +78,21 @@ We decided that we would use Material UI's APIs for some of our features since w
 
 ### Home Page
 
-#### The home page for not logged-in users is the same as the visitor's home page. They will be able to see the artworks of different rooms and the museum info page. However, every other page will lead to a log in page. 
+#### The home page for not logged-in users is the same as the visitor's home page. They are able to view the artworks of different rooms and vie the museum's information, such as its name, the visit fee and the museum's opening hours. However, from here attempting to buy a ticket or loan an artwork leads the user to the log in page.
 
 ## Visitor Pages
 
 ### Home Page
 
-#### The home page for visitor's gives quick access to the different rooms of the museum through a carousel of room cards, allowing the users to get a sneak peak at the rooms general ambiance through the card's pictures. Under that, the visitor can quickly access their tickets, loans and museum info page with intuitive buttons.
+#### The home page for visitor's gives quick access to the different rooms of the museum through a carousel of room cards, allowing the users to get a sneak peak of the room's general ambiance through the card's pictures. Under that, the visitor can quickly access their tickets, buy new tickets, loan requests they've made and the museum info page with buttons.
 
 ### View Loans
 
-#### The loan page display's the visitor's loan request as well as their status requests. The visitor's delete their loan requests only if the loan request isn't active, meaning its a loan request that got accepted.
+#### The loan page display's the visitor's loan requests as well as their status. The visitors delete their loan requests only if the loan request isn't active, meaning it's a loan request that got accepted by an employee.
 
 ### View Tickets
 
-#### The ticket page display's the visitor's active tickets as well as expired ones. It also allows visitor's to buy more tickets through the use of an intuitive button that opens a model to buy tickets.
+#### The ticket page display's the visitor's active tickets as well as expired ones. It also allows visitors to buy more tickets through the use of an intuitive button that opens a form to buy tickets. They can choose the number of tickets they wish to purchase and their date. The total price is also displayed.
 
 ## Manager Page
 
