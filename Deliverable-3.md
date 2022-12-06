@@ -5,6 +5,7 @@
 * [Meeting minutes](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#meeting-minutes)
 * [Key Design Decisions](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#key-design-decisions)
 * [Architecture Model](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#architecture-model)
+* [Frontend Description) (https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/Deliverable-3#frontend-description)
 * [Website Demo](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/website-demo)
 
 ---
@@ -66,7 +67,7 @@ We decided that we would use Material UI's APIs for some of our features since w
 
 <img width="947" alt="Screenshot 2022-12-05 at 6 15 15 PM" src="https://user-images.githubusercontent.com/77687862/205763748-0f0c6822-cf9a-44e0-b4f0-0d2e241fdf6c.png">
 
-
+# Frontend Description
 
 # Website Demo
  The website frontend GUI can be found [here](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/website-demo)
