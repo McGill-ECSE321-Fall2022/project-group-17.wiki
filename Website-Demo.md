@@ -17,6 +17,10 @@
 ### Loan artworks
 ![RQ Visitor Loan](https://user-images.githubusercontent.com/97411303/205787026-a0052462-bbe7-4c73-a67f-720f3111cc40.png)
 
+### View museum info
+![RQ Visitor View Museum Info](https://user-images.githubusercontent.com/97411303/205797408-c540dfaf-8bcc-4780-9bd8-8c7f48ff4bd4.jpg)
+
+
 ## Employee view
 
 ### Employee home page
