@@ -50,6 +50,12 @@
 ### Move artwork
 ![RQ Employee Move Artwork](https://user-images.githubusercontent.com/97411303/205788234-5194f08a-27a5-446b-ad1f-14694ca028cc.jpg)
 
+### Edit artwork image
+![RQ Employee Change Artwork Image](https://user-images.githubusercontent.com/97411303/205807635-fd830d5d-a7be-481c-a27f-1295d16d5877.jpg)
+
+### Delete artwork
+![RQ Employee Delete Artwork](https://user-images.githubusercontent.com/97411303/205807691-9196ac95-aba3-4913-b8ca-aacfe04c954b.jpg)
+
 ### View ticket
 ![RQ Manager View Ticket](https://user-images.githubusercontent.com/97411303/205797164-34647f7e-ad91-405f-8f2b-82f650aca2c7.png)
 
@@ -63,12 +69,15 @@
 ![RQ Employee Delete Room](https://user-images.githubusercontent.com/97411303/205798245-45ca49c3-dbee-442a-a4d4-2cc01361f98a.jpg)
 
 ### Create artwork
-![RQ Employee New Artwork](https://user-images.githubusercontent.com/97411303/205798712-0694d586-69ef-4dd6-b99f-3c88c63c7593.jpg)
+![RQ Employee New Artwork](https://user-images.githubusercontent.com/97411303/205807923-52ffbcf4-a93a-4883-941a-41f8f8d8e2bb.jpg)
 
 ### Employee profile
 ![RQ Profile Page](https://user-images.githubusercontent.com/97411303/205806678-6b9fd9d6-90e9-42dc-8029-f91ce687306c.png)
 
 ## Manager view
+
+### Manager profile
+![RQ Manager Profile](https://user-images.githubusercontent.com/97411303/205808228-d01ae656-c3ed-4995-bcb8-951e981b50fd.jpg)
 
 ### Manager home page
 ![RQ Manager Home Page](https://user-images.githubusercontent.com/97411303/205789369-696d9b83-f39f-4b28-b66a-bb86871701d6.png)
@@ -87,7 +96,9 @@
 
 ## Common View
 
-### Profile page
-![RQ Profile Page](https://user-images.githubusercontent.com/97411303/205796285-c365e0e6-c9c0-4c87-9e45-eadc00c60e49.png)
+### Sign up
+![RQ Sign Up](https://user-images.githubusercontent.com/97411303/205808070-621610f5-ef93-42ec-96fb-0c7e82ac9a62.jpg)
 
+### Login
+![RQ Login](https://user-images.githubusercontent.com/97411303/205808159-2298b609-82e7-48e4-87e0-d2a36957c1a7.jpg)
 
