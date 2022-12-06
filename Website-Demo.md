@@ -29,6 +29,9 @@
 ### View museum info
 ![RQ Visitor View Museum Info](https://user-images.githubusercontent.com/97411303/205797408-c540dfaf-8bcc-4780-9bd8-8c7f48ff4bd4.jpg)
 
+### Visitor profile
+![RQ Employee Profile](https://user-images.githubusercontent.com/97411303/205806611-0547f304-76d2-4b4e-9fd2-32d4b311dd8c.jpg)
+
 
 ## Employee view
 
@@ -41,20 +44,23 @@
 ### Move artwork
 ![RQ Employee Move Artwork](https://user-images.githubusercontent.com/97411303/205788234-5194f08a-27a5-446b-ad1f-14694ca028cc.jpg)
 
-### View Ticket
+### View ticket
 ![RQ Manager View Ticket](https://user-images.githubusercontent.com/97411303/205797164-34647f7e-ad91-405f-8f2b-82f650aca2c7.png)
 
-### Create Room
+### Create room
 ![RQ Employee Add Room](https://user-images.githubusercontent.com/97411303/205797836-478878a6-b643-44c2-8413-3248116bdf67.jpg)
 
-### Edit Room
+### Edit room
 ![RQ Employee Edit Room](https://user-images.githubusercontent.com/97411303/205797997-f9d93025-5265-4fbc-ae74-ca03d1f94da7.jpg)
 
-### Delete Room
+### Delete room
 ![RQ Employee Delete Room](https://user-images.githubusercontent.com/97411303/205798245-45ca49c3-dbee-442a-a4d4-2cc01361f98a.jpg)
 
-### Create Artwork
+### Create artwork
 ![RQ Employee New Artwork](https://user-images.githubusercontent.com/97411303/205798712-0694d586-69ef-4dd6-b99f-3c88c63c7593.jpg)
+
+### Employee profile
+![RQ Profile Page](https://user-images.githubusercontent.com/97411303/205806678-6b9fd9d6-90e9-42dc-8029-f91ce687306c.png)
 
 ## Manager view
 
@@ -67,7 +73,7 @@
 ### Edit employee schedule
 ![RQ Manager Edit Schedule](https://user-images.githubusercontent.com/97411303/205789173-c7779fa9-8a15-42a7-95c2-aa03b9921519.png)
 
-### Edit museum info 
+### Edit museum schedule 
 ![RQ Manager Edit Museum Info](https://user-images.githubusercontent.com/97411303/205796762-4665caab-68e7-41d8-80eb-dfaa398ececa.jpg)
 
 ### Add museum
