@@ -69,5 +69,13 @@ We decided that we would use Material UI's APIs for some of our features since w
 
 # Frontend Description
 
+## Manager Pages
+
+### Loan
+
+####
+Through selecting Loan on the navigator bar at the top of the screen, you can view all the loan requests as well as accept them. You can also view all the artworks which are on loan, and take them off loan. This page is the key page in order for either the manager or an employee to manage everything to do with loans.
+
+
 # Website Demo
  The website frontend GUI can be found [here](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/website-demo)
