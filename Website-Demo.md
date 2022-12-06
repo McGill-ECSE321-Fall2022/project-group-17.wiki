@@ -1,9 +1,12 @@
 # Website Demo
 
+### Logged out home page
+![Logged out home page](RQ Home Page.png)
 
 ## Visitor view
 
 ### Visitor home page
+![](Dragster.jpg)
 
 ### View artworks
 
