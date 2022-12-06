@@ -24,12 +24,12 @@
 
 |         Name         | Contributions                                                                               | Effort (hours) |
 | :------------------: | ------------------------------------------------------------------------------------------- | :------------: |
-|       Siger Ma       | Designed UI pages organization. Creating issues and managing Kanban board. Responsible for multiple UI components (see project board), backend improvements for artwork, room, loan and ticket RESTful APIs. Integration of software and SQL dump. |        58       |
+|       Siger Ma       | Designed UI pages organization. Creating issues and managing Kanban board. Responsible for multiple UI components (see project board), backend improvements for artwork, room, loan and ticket RESTful APIs. Integration of software and SQL dump. |        47       |
 |     Victor Zhao      | Learn React and JS, responsible for manager viewing all employees and viewing/editing the employee's schedule, employee viewing their own schedule, documented                                                                                            |        24        |
 |     Zahra Landou     |  Documented                                                                                           |    5            |
 |      Eric Joung      |                                                                                             |                |
-| Kieyan Mamiche Afara | Learn React and JS, did most of the UI for edit room, edit artwork loan info, edit artwork info and move artwork, documented                                                                                             |      23          |
-|      Kevin Luo       | Frontend setup. Account authorization management and restricting RESTful endpoints. Responsible for login, editing Profile (manager, visitor, employee), sign up page for visitors, creating employee accounts from manager account, navigation bar. Helping in debugging.                      |                
+| Kieyan Mamiche Afara | Learn React and JS, did most of the UI for edit room, edit artwork loan info, edit artwork info, move artwork and manager home, documented                                                                                             |      23          |
+|      Kevin Luo       | Frontend setup. Account authorization management and restricting RESTful endpoints. Responsible for login, editing Profile (manager, visitor, employee), sign up page for visitors, creating employee accounts from manager account, navigation bar, visitor home page, employee home page. Helping in debugging.                      |      43          
 
 
 # Meeting Minutes
