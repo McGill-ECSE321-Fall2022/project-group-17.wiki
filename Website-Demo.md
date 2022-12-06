@@ -39,6 +39,15 @@
 ### Edit employee schedule
 ![RQ Manager Edit Schedule](https://user-images.githubusercontent.com/97411303/205789173-c7779fa9-8a15-42a7-95c2-aa03b9921519.png)
 
+### Edit museum info 
+![RQ Manager Edit Museum Info](https://user-images.githubusercontent.com/97411303/205796762-4665caab-68e7-41d8-80eb-dfaa398ececa.jpg)
+
+### Add museum
+![RQ Manager Add Museum](https://user-images.githubusercontent.com/97411303/205796939-abb74c4d-8b39-41b8-b67a-3cde6b3824b2.jpg)
+
+### View Ticket
+![RQ Manager View Ticket](https://user-images.githubusercontent.com/97411303/205797164-34647f7e-ad91-405f-8f2b-82f650aca2c7.png)
+
 ## Common View
 
 ### Profile page
