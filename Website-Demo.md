@@ -24,6 +24,7 @@
 ![RQ Visitor Loan Modal](https://user-images.githubusercontent.com/97411303/205805754-cf030654-fcc3-4c7f-8ef8-24dadadd18a0.jpg)
 
 ### View museum schedule
+![RQ Visitor View Museum Schedule](https://user-images.githubusercontent.com/97411303/205805819-04fe02bb-a9ee-40ae-ab36-6862fb0efbf4.jpg)
 
 ### View museum info
 ![RQ Visitor View Museum Info](https://user-images.githubusercontent.com/97411303/205797408-c540dfaf-8bcc-4780-9bd8-8c7f48ff4bd4.jpg)
