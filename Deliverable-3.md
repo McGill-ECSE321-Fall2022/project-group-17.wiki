@@ -79,7 +79,7 @@ We decided that we would use Material UI's APIs for some of our features since w
 
 ### Home Page
 
-#### The home page 
+#### The home page for visitor's gives quick access to the different rooms of the museum through a carousel of room cards, allowing the users to get a sneak peak at the rooms general ambiance through the card's pictures. Under that, the visitor can quickly access their tickets, loans and museum info page with intuitive buttons.
 
 ## Manager Page
 
