@@ -39,4 +39,9 @@
 ### Edit employee schedule
 ![RQ Manager Edit Schedule](https://user-images.githubusercontent.com/97411303/205789173-c7779fa9-8a15-42a7-95c2-aa03b9921519.png)
 
+## Common View
+
+### Profile page
+![RQ Profile Page](https://user-images.githubusercontent.com/97411303/205796285-c365e0e6-c9c0-4c87-9e45-eadc00c60e49.png)
+
 
