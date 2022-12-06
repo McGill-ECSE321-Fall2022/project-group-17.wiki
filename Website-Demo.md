@@ -20,7 +20,7 @@
 ### View artwork detail
 ![RQ Visitor Artwork Detail](https://user-images.githubusercontent.com/97411303/205804821-f80e762d-be49-41ea-9e19-d578d6950a09.png)
 
-### Loan request modal Form
+### Loan request modal form
 ![RQ Visitor Loan Modal](https://user-images.githubusercontent.com/97411303/205805754-cf030654-fcc3-4c7f-8ef8-24dadadd18a0.jpg)
 
 ### View museum schedule
