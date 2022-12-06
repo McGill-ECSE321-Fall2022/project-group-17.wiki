@@ -69,11 +69,35 @@ We decided that we would use Material UI's APIs for some of our features since w
 
 # Frontend Description
 
+## Manager Page
+
 ### Manage Employees
 
-####Through scrolling down on the Home page, you can see the manage employees button, and if you click it, you can manage your employees. On this page, you can add and employee, hire one you’ve added, fire one, or view their schedule. 
+#### Through scrolling down on the Home page, you can see the manage employees button, and if you click it, you can manage your employees. On this page, you can add and employee, hire one you’ve added, fire one, or view their schedule. 
 
-###  
+## Common Staff Pages
+
+### Loan
+
+#### Through selecting Loan on the navigator bar at the top of the screen, you can view all the loan requests as well as accept them. You can also view all the artworks which are on loan, and take them off loan. This page is the key page in order for either the manager or an employee to manage everything to do with loans.
+
+### Ticket
+
+#### Through selecting Ticket on the navigator bar at the top of the screen, you can view all the tickets of a visitor based on the visitor’s id. In this view, you can see all the tickets of the visitor as well as whether the ticket is valid, and how long the ticket is valid for.  You can also see the id of the ticket as well.
+
+### Room
+
+#### Through selecting Room on the navigator bar at the top of the screen, you can view all the rooms by their name. Once you click on a specific room, you can view the room and all the artworks in it. You can edit the artworks information as well as move the artwork. You can also create a new room or edit the current room. 
+
+### Museum Info
+
+#### Through scrolling down on the Home page, you can see the museum info button, and if you click it, you can view the museum info. Here you can view the name of the museum, the visiting hours and the opening hours.
+
+### View Schedule
+
+#### Through scrolling down on the Home page, you can see the View Your Schedule button, and if you click it, you can view your schedule. On this page you can see your shifts.
+
+
 
 # Website Demo
  The website frontend GUI can be found [here](https://github.com/McGill-ECSE321-Fall2022/project-group-17/wiki/website-demo)
