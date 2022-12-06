@@ -14,12 +14,12 @@
 
 |         Name         | Roles    |
 | :------------------: | -------- |
-|       Siger Ma       |          |
-|     Victor Zhao      |          |
-|     Zahra Landou     |          |
+|       Siger Ma       |     Manager, Reviewer     |
+|     Victor Zhao      |    Reviewer      |
+|     Zahra Landou     |     Documenter     |
 |      Eric Joung      |          |
 | Kieyan Mamiche Afara |          |
-|      Kevin Luo       |          |
+|      Kevin Luo       |    Manager, Reviewer      |
 
 # Effort Table
 
