@@ -17,8 +17,10 @@
 ## Employee view
 
 ### Handle loan requests
+![RQ Employee Loan Requests](https://user-images.githubusercontent.com/97411303/205788015-1a4e6740-d2ff-4060-8bc4-174c14a0d7d4.png)
 
 ### Move artwork
+![RQ Employee Move Artwork](https://user-images.githubusercontent.com/97411303/205788234-5194f08a-27a5-446b-ad1f-14694ca028cc.jpg)
 
 ## Manager view
 
