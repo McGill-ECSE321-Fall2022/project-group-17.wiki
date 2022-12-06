@@ -81,7 +81,13 @@ We decided that we would use Material UI's APIs for some of our features since w
 
 #### The home page for visitor's gives quick access to the different rooms of the museum through a carousel of room cards, allowing the users to get a sneak peak at the rooms general ambiance through the card's pictures. Under that, the visitor can quickly access their tickets, loans and museum info page with intuitive buttons.
 
-### 
+### View Loans
+
+#### The loan page display's the visitor's loan request as well as their status requests. The visitor's delete their loan requests only if the loan request isn't active, meaning its a loan request that got accepted.
+
+### View Tickets
+
+#### The ticket page display's the visitor's active tickets as well as expired ones. It also allows visitor's to buy more tickets through the use of an intuitive button that opens a model to buy tickets.
 
 ## Manager Page
 
