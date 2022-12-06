@@ -92,7 +92,7 @@ The loan page display's the visitor's loan requests as well as their status. The
 
 ### View Tickets
 
-The ticket page display's the visitor's active tickets as well as expired ones. It also allows visitors to buy more tickets through the use of an intuitive button that opens a form to buy tickets. They can choose the number of tickets they wish to purchase and their date. The total price is also displayed in the form.
+The ticket page display's the visitor's active tickets as well as expired ones. It also allows visitors to buy more tickets through the use of an intuitive button that opens a modal form to buy tickets. They can choose the number of tickets they wish to purchase and their date. The total price is also displayed in the form.
 
 ### View museum info 
 The user can view the museum's information, such as its name, the visit fee and the museum's opening hours.
